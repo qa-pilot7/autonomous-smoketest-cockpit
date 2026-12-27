@@ -1,0 +1,30 @@
+{
+  "id": "www-lotto-brandenburg-de-2d8540",
+  "name": "www.lotto-brandenburg.de",
+  "baseUrl": "https://www.lotto-brandenburg.de/lotto",
+  "allowedHosts": [
+    "www.lotto-brandenburg.de"
+  ],
+  "maxPages": 3,
+  "rejectCookieBanner": true,
+  "useAi": true,
+  "requirements": "Anwender können Lotto auf der Webseite spielen",
+  "createdAt": "2026-12-27T16:47:21.016Z",
+  "phase": "neu",
+  "notice": {
+    "kind": "warn",
+    "text": "Vom Nutzer gestoppt."
+  },
+  "exploration": null,
+  "plan": null,
+  "risks": [],
+  "cases": [],
+  "runs": [],
+  "findings": [],
+  "ai": {
+    "calls": 0,
+    "input": 0,
+    "output": 0,
+    "notes": []
+  }
+}

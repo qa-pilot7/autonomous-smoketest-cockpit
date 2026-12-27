@@ -1,0 +1,12 @@
+{
+  "id": "management",
+  "name": "Testmanagement",
+  "order": 1,
+  "may": "Seiten der erlaubten Domains lesen, Cookie-Banner ablehnen, Risiken und Testplan vorschlagen.",
+  "never": "Daten absenden, fremde Domains untersuchen, Links wie Abmelden oder Löschen aufrufen, den Plan freigeben.",
+  "todo": { "tab": "testplan", "label": "Testplan prüfen" },
+  "capabilities": ["site.read", "ai.suggest"],
+  "ai": { "effort": "medium", "hint": "Gilt ab der nächsten Erkundung." },
+  "limits": { "maxRisks": { "label": "Höchstens zusätzliche Risiken der KI", "default": 5, "min": 1, "max": 10 } },
+  "skills": []
+}

@@ -1,0 +1,1938 @@
+{
+  "id": "demo-playwright-dev-987ff7",
+  "name": "demo.playwright.dev",
+  "baseUrl": "https://demo.playwright.dev/todomvc/#/",
+  "allowedHosts": [
+    "demo.playwright.dev"
+  ],
+  "maxPages": 5,
+  "rejectCookieBanner": true,
+  "useAi": true,
+  "requirements": "Anwender können Tasks erstellen, erledigen, anzeigen, ausblenden",
+  "createdAt": "2026-12-27T16:29:57.968Z",
+  "phase": "testfaelle",
+  "notice": null,
+  "exploration": {
+    "pages": [
+      {
+        "id": "S1",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "path": "/todomvc/#/",
+        "status": 200,
+        "loadMs": 745,
+        "errors": [],
+        "blockedWrites": 0,
+        "blockedByBotProtection": false,
+        "linkCount": 3,
+        "safeLinks": [],
+        "title": "React • TodoMVC",
+        "lang": "en",
+        "headings": [
+          "todos"
+        ],
+        "text": "This is just a demo of TodoMVC for testing, not the real TodoMVC app. todos Double-click to edit a todo Created by Remo H. Jansen Part of TodoMVC",
+        "forms": [],
+        "elements": [
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "text",
+            "label": "",
+            "text": "",
+            "placeholder": "What needs to be done?",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e1",
+            "target": {
+              "placeholder": "What needs to be done?",
+              "desc": "What needs to be done?"
+            }
+          }
+        ]
+      }
+    ],
+    "skipped": {
+      "robots": 0,
+      "sideEffect": 0,
+      "foreign": 3,
+      "limit": 0
+    },
+    "robots": false,
+    "robotsForbidsStart": false,
+    "at": "2026-12-27T16:30:07.524Z"
+  },
+  "plan": {
+    "basis": "Anwender können Tasks erstellen, erledigen, anzeigen, ausblenden",
+    "scope": [
+      "/todomvc/#/"
+    ],
+    "notInScope": [
+      "Bereiche hinter einer Anmeldung, ausgenommen die Anmeldung selbst",
+      "Last-, Performance- und Sicherheitstests",
+      "Andere Browser als Chromium, echte Mobilgeräte"
+    ],
+    "approach": "Risikobasierter Systemtest von außen (Black Box). Tests zu hohen Risiken laufen zuerst.",
+    "entry": [
+      "Die Website ist erreichbar und blockiert automatisierte Zugriffe nicht.",
+      "Der Testplan ist freigegeben."
+    ],
+    "exit": [
+      "Alle freigegebenen Testfälle zu hohen Risiken sind ausgeführt.",
+      "Zu hohen Risiken ist keine Abweichung offen oder nicht eingeordnet."
+    ],
+    "approvedAt": "2026-12-27T16:30:37.333Z"
+  },
+  "risks": [
+    {
+      "key": "barrierefrei",
+      "title": "Menschen mit Einschränkungen können die Website nicht bedienen",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Auf Websites häufig und teils gesetzlich geregelt.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-01"
+    },
+    {
+      "key": "ki1",
+      "title": "Neue Tasks werden nicht oder falsch angelegt",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Das Anlegen über das Feld „What needs to be done?“ ist die Kernfunktion. Prüfbar mit normalen, leeren, sehr langen Eingaben und Sonderzeichen: Der Task erscheint genau einmal und mit korrektem Text; das Verhalten bei leerer Eingabe ist fachlich zu klären.",
+      "source": "KI",
+      "included": true,
+      "id": "R-02"
+    },
+    {
+      "key": "ki2",
+      "title": "Erledigt-Status wird falsch gesetzt oder dem falschen Task zugeordnet",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Anwender verlassen sich darauf, offene und erledigte Tasks zu unterscheiden. Prüfbar mit mehreren, auch gleichnamigen Tasks: Nur der gewählte Task wechselt den Status.",
+      "source": "KI",
+      "included": true,
+      "id": "R-03"
+    },
+    {
+      "key": "ki3",
+      "title": "Anzeigen und Ausblenden liefert die falschen Tasks",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Werden offene Tasks verborgen oder auszublendende weiter gezeigt, übersehen Anwender Aufgaben. Prüfbar mit einer gemischten Liste und Statuswechsel bei ausgeblendeten Tasks. Nach welchem Kriterium ausgeblendet wird, lässt die Anforderung offen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-04"
+    },
+    {
+      "key": "links",
+      "title": "Interne Links führen ins Leere",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "3 Links auf den erkundeten Seiten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-05"
+    },
+    {
+      "key": "mobil",
+      "title": "Die Website ist auf dem Smartphone schlecht bedienbar",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Ein großer Teil der Zugriffe kommt vom Smartphone.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-06"
+    },
+    {
+      "key": "ki4",
+      "title": "Bearbeiten per Doppelklick verfälscht oder verliert den Task-Text",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Die Seite nennt „Double-click to edit a todo“. Prüfbar durch Ändern eines Tasks in einer Liste mit mehreren Einträgen: Der neue Text wird übernommen, andere Tasks und der Erledigt-Status bleiben unverändert.",
+      "source": "KI",
+      "included": true,
+      "id": "R-07"
+    },
+    {
+      "key": "ki5",
+      "title": "Tasks oder ihr Status gehen beim Neuladen der Seite verloren",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Ein Verlust würde die Task-Liste im Alltag entwerten. Prüfbar durch Anlegen, Erledigen und Neuladen. Dauerhafte Speicherung ist in der Anforderung nicht genannt, das Sollverhalten ist vorab zu klären.",
+      "source": "KI",
+      "included": true,
+      "id": "R-08"
+    },
+    {
+      "key": "erreichbar",
+      "title": "Wichtige Seiten sind nicht erreichbar oder leer",
+      "likelihood": 1,
+      "impact": 3,
+      "why": "Erkundete Seiten: 1.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-09"
+    },
+    {
+      "key": "skriptfehler",
+      "title": "Skriptfehler machen Funktionen unbrauchbar",
+      "likelihood": 1,
+      "impact": 2,
+      "why": "Bei der Erkundung nicht aufgetreten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-10"
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC-001",
+      "path": "/todomvc/#/",
+      "title": "Seite /todomvc/#/ hat keine schweren Barrieren",
+      "condition": "WCAG 2.1 A und AA, automatisch prüfbarer Teil",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "a11y"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "3d64e658196e7987",
+        "at": "2026-12-27T16:30:51.371Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-002",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Einzelnen Task anlegen",
+      "condition": "Ein gültiger Text wird nach Bestätigung mit Enter als Task angezeigt",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Milch kaufen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Milch kaufen"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "725c7c644b6eb800",
+        "at": "2026-12-27T16:31:06.318Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-003",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Mehrere Tasks nacheinander anlegen",
+      "condition": "Weitere Tasks ersetzen oder verändern bereits angelegte Tasks nicht",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Bericht schreiben"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Termin absagen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Blumen gießen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Bericht schreiben"
+        },
+        {
+          "type": "text",
+          "value": "Termin absagen"
+        },
+        {
+          "type": "text",
+          "value": "Blumen gießen"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "54ad9286e03ab500",
+        "at": "2026-12-27T16:31:07.433Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-004",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task mit Umlauten und Sonderzeichen anlegen",
+      "condition": "Umlaute und Sonderzeichen im Task-Text werden unverändert angezeigt",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Grüße an Müller & Söhne: 5 < 7, 100 % \"fertig\""
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Grüße an Müller & Söhne: 5 < 7, 100 % \"fertig\""
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "f299c95d99f19ae3",
+        "at": "2026-12-27T16:31:08.133Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-005",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task mit langem Text anlegen",
+      "condition": "Ein langer Task-Text wird vollständig übernommen; eine Längengrenze ist nicht bekannt",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Unterlagen für das Quartalsgespräch zusammenstellen, mit dem Team abstimmen, offene Fragen notieren, Zahlen aus dem Vormonat prüfen und die fertige Fassung bis Freitagmittag an alle Beteiligten verteilen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Unterlagen für das Quartalsgespräch zusammenstellen, mit dem Team abstimmen, offene Fragen notieren, Zahlen aus dem Vormonat prüfen und die fertige Fassung bis Freitagmittag an alle Beteiligten vertei"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "b946074be6a2f028",
+        "at": "2026-12-27T16:31:08.649Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-006",
+      "path": "/todomvc/#/",
+      "title": "Seite /todomvc/#/ passt auf ein Smartphone",
+      "condition": "Breite 375 Pixel ohne seitliches Scrollen",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "viewport",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noSideScroll"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-06",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "003f368ca3c5340c",
+        "at": "2026-12-27T16:30:51.371Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-007",
+      "path": "/todomvc/#/",
+      "title": "Seite /todomvc/#/ wird fehlerfrei geladen",
+      "condition": "Antwort ohne Fehlercode, Seitentitel und Inhalt vorhanden",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "hasContent"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-09",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "4cd62021953b2253",
+        "at": "2026-12-27T16:30:51.371Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-008",
+      "path": "/todomvc/#/",
+      "title": "Unbekannte Adresse liefert eine Fehlerseite",
+      "condition": "Nicht vorhandene Seite antwortet mit 404",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/qa-cockpit-gibt-es-nicht"
+        }
+      ],
+      "expected": [
+        {
+          "type": "status",
+          "code": 404
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-09",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "7c0c5385c4c790ae",
+        "at": "2026-12-27T16:30:51.371Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-009",
+      "path": "/todomvc/#/",
+      "title": "Seite /todomvc/#/ löst keinen Skriptfehler aus",
+      "condition": "Laden ohne unbehandelten JavaScript-Fehler",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noJsErrors"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-10",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "b0f92831bbb3181e",
+        "at": "2026-12-27T16:30:51.371Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-010",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task nach leerer Eingabe anlegen",
+      "condition": "Nach dem Absenden eines leeren Eingabefelds lässt sich weiterhin ein gültiger Task anlegen",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Rechnung prüfen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Rechnung prüfen"
+        },
+        {
+          "type": "visible",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "e59172ad700fb2dc",
+        "at": "2026-12-27T16:34:34.624Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-011",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Eingabe vor dem Absenden korrigieren",
+      "condition": "Wird der Text vor dem Absenden ersetzt, wird der Task mit dem zuletzt eingegebenen Text angelegt",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Milch kaufen"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Brot holen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Brot holen"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "bc6ed863d3712f2c",
+        "at": "2026-12-27T16:34:35.086Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-012",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task nur aus Ziffern anlegen",
+      "condition": "Gültige Klasse: Text, der ausschließlich aus Ziffern besteht, wird unverändert als Task angezeigt",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "0012345"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "0012345"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "683e55366668d7cf",
+        "at": "2026-12-27T16:34:35.386Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-013",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task mit Leerzeichen am Anfang und Ende anlegen",
+      "condition": "Gültige Klasse: Text mit Leerzeichen am Rand wird als Task angelegt, der eigentliche Text bleibt vollständig",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "  Arzt anrufen  "
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Arzt anrufen"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "8ad0f59929987979",
+        "at": "2026-12-27T16:34:35.603Z"
+      },
+      "last": {
+        "runId": "L-003",
+        "status": "bestanden",
+        "at": "2026-12-27T16:34:53.487Z"
+      }
+    },
+    {
+      "id": "TC-014",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task mit spitzen Klammern unverändert anzeigen",
+      "condition": "Text, der wie eine Formatierung aussieht, wird als normaler Task-Text angelegt und vollständig angezeigt",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Testtask <b>fett</b> Ende"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Testtask <b>fett</b> Ende"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "66e1ca908be1a553",
+        "at": "2026-12-27T16:54:44.692Z"
+      },
+      "last": null
+    },
+    {
+      "id": "TC-015",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task nach Eingabe nur aus Leerzeichen anlegen",
+      "condition": "Nach dem Absenden einer Eingabe nur aus Leerzeichen lässt sich weiterhin ein gültiger Task anlegen",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "   "
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Testtask nach Leerzeichen"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Testtask nach Leerzeichen"
+        },
+        {
+          "type": "visible",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "dd2586943622c217",
+        "at": "2026-12-27T16:54:45.468Z"
+      },
+      "last": null
+    },
+    {
+      "id": "TC-016",
+      "riskId": "R-02",
+      "path": "/todomvc/#/",
+      "title": "Task mit Emoji anlegen",
+      "condition": "Emoji im Freitext werden beim Anlegen unverändert übernommen",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/todomvc/#/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          },
+          "value": "Testtask 🚀 Rakete"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "placeholder": "What needs to be done?",
+            "desc": "What needs to be done?"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "Testtask 🚀 Rakete"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „What needs to be done?“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "c8be03867aab8814",
+        "at": "2026-12-27T16:54:45.967Z"
+      },
+      "last": null
+    }
+  ],
+  "runs": [
+    {
+      "id": "L-001",
+      "kind": "Alle freigegebenen",
+      "startedAt": "2026-12-27T16:31:24.616Z",
+      "status": "fertig",
+      "headed": false,
+      "caseIds": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1456,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": "Error: Diese Barrieren wurden gefunden\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"color-contrast: Elements must meet minimum color contrast ratio thresholds (4×, z. B. h1)\",\n+ ]",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-002": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1541,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-002-0-3.jpg"
+        },
+        "TC-003": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2222,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-003-0-9.jpg"
+        },
+        "TC-004": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1425,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-004-0-3.jpg"
+        },
+        "TC-005": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1367,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-005-0-3.jpg"
+        },
+        "TC-006": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 977,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-006-0-2.jpg"
+        },
+        "TC-007": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 968,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-007-0-2.jpg"
+        },
+        "TC-008": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 970,
+          "url": "https://demo.playwright.dev/qa-cockpit-gibt-es-nicht",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-008-0-1.jpg"
+        },
+        "TC-009": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 931,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-009-0-1.jpg"
+        }
+      },
+      "images": {
+        "TC-001": [
+          "TC-001-0-0.jpg",
+          "TC-001-1-0.jpg"
+        ],
+        "TC-002": [
+          "TC-002-0-0.jpg",
+          "TC-002-0-1.jpg",
+          "TC-002-0-2.jpg",
+          "TC-002-0-3.jpg"
+        ],
+        "TC-003": [
+          "TC-003-0-0.jpg",
+          "TC-003-0-1.jpg",
+          "TC-003-0-2.jpg",
+          "TC-003-0-3.jpg",
+          "TC-003-0-4.jpg",
+          "TC-003-0-5.jpg",
+          "TC-003-0-6.jpg",
+          "TC-003-0-7.jpg",
+          "TC-003-0-8.jpg",
+          "TC-003-0-9.jpg"
+        ],
+        "TC-004": [
+          "TC-004-0-0.jpg",
+          "TC-004-0-1.jpg",
+          "TC-004-0-2.jpg",
+          "TC-004-0-3.jpg"
+        ],
+        "TC-005": [
+          "TC-005-0-0.jpg",
+          "TC-005-0-1.jpg",
+          "TC-005-0-2.jpg",
+          "TC-005-0-3.jpg"
+        ],
+        "TC-006": [
+          "TC-006-0-0.jpg",
+          "TC-006-0-1.jpg",
+          "TC-006-0-2.jpg"
+        ],
+        "TC-007": [
+          "TC-007-0-0.jpg",
+          "TC-007-0-1.jpg",
+          "TC-007-0-2.jpg"
+        ],
+        "TC-008": [
+          "TC-008-0-0.jpg",
+          "TC-008-0-1.jpg"
+        ],
+        "TC-009": [
+          "TC-009-0-0.jpg",
+          "TC-009-0-1.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:31:42.935Z"
+    },
+    {
+      "id": "L-002",
+      "kind": "Fehlernachtest",
+      "startedAt": "2026-12-27T16:31:55.417Z",
+      "status": "fertig",
+      "headed": false,
+      "caseIds": [
+        "TC-001"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1512,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": "Error: Diese Barrieren wurden gefunden\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"color-contrast: Elements must meet minimum color contrast ratio thresholds (4×, z. B. h1)\",\n+ ]",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        }
+      },
+      "images": {
+        "TC-001": [
+          "TC-001-0-0.jpg",
+          "TC-001-1-0.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:32:02.069Z"
+    },
+    {
+      "id": "L-003",
+      "kind": "Alle freigegebenen",
+      "startedAt": "2026-12-27T16:34:53.487Z",
+      "status": "fertig",
+      "headed": true,
+      "caseIds": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 3236,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": "Error: Diese Barrieren wurden gefunden\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"color-contrast: Elements must meet minimum color contrast ratio thresholds (4×, z. B. h1)\",\n+ ]",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-002": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2808,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-002-0-3.jpg"
+        },
+        "TC-003": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 5107,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-003-0-9.jpg"
+        },
+        "TC-004": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2489,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-004-0-3.jpg"
+        },
+        "TC-005": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2279,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-005-0-3.jpg"
+        },
+        "TC-006": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1046,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-006-0-2.jpg"
+        },
+        "TC-007": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1069,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-007-0-2.jpg"
+        },
+        "TC-008": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 871,
+          "url": "https://demo.playwright.dev/qa-cockpit-gibt-es-nicht",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-008-0-1.jpg"
+        },
+        "TC-009": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1005,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-009-0-1.jpg"
+        },
+        "TC-010": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 3071,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-010-0-5.jpg"
+        },
+        "TC-011": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2755,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-011-0-4.jpg"
+        },
+        "TC-012": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2281,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-012-0-3.jpg"
+        },
+        "TC-013": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2218,
+          "url": "https://demo.playwright.dev/todomvc/#/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-013-0-3.jpg"
+        }
+      },
+      "images": {
+        "TC-001": [
+          "TC-001-0-0.jpg",
+          "TC-001-1-0.jpg"
+        ],
+        "TC-002": [
+          "TC-002-0-0.jpg",
+          "TC-002-0-1.jpg",
+          "TC-002-0-2.jpg",
+          "TC-002-0-3.jpg"
+        ],
+        "TC-003": [
+          "TC-003-0-0.jpg",
+          "TC-003-0-1.jpg",
+          "TC-003-0-2.jpg",
+          "TC-003-0-3.jpg",
+          "TC-003-0-4.jpg",
+          "TC-003-0-5.jpg",
+          "TC-003-0-6.jpg",
+          "TC-003-0-7.jpg",
+          "TC-003-0-8.jpg",
+          "TC-003-0-9.jpg"
+        ],
+        "TC-004": [
+          "TC-004-0-0.jpg",
+          "TC-004-0-1.jpg",
+          "TC-004-0-2.jpg",
+          "TC-004-0-3.jpg"
+        ],
+        "TC-005": [
+          "TC-005-0-0.jpg",
+          "TC-005-0-1.jpg",
+          "TC-005-0-2.jpg",
+          "TC-005-0-3.jpg"
+        ],
+        "TC-006": [
+          "TC-006-0-0.jpg",
+          "TC-006-0-1.jpg",
+          "TC-006-0-2.jpg"
+        ],
+        "TC-007": [
+          "TC-007-0-0.jpg",
+          "TC-007-0-1.jpg",
+          "TC-007-0-2.jpg"
+        ],
+        "TC-008": [
+          "TC-008-0-0.jpg",
+          "TC-008-0-1.jpg"
+        ],
+        "TC-009": [
+          "TC-009-0-0.jpg",
+          "TC-009-0-1.jpg"
+        ],
+        "TC-010": [
+          "TC-010-0-0.jpg",
+          "TC-010-0-1.jpg",
+          "TC-010-0-2.jpg",
+          "TC-010-0-3.jpg",
+          "TC-010-0-4.jpg",
+          "TC-010-0-5.jpg"
+        ],
+        "TC-011": [
+          "TC-011-0-0.jpg",
+          "TC-011-0-1.jpg",
+          "TC-011-0-2.jpg",
+          "TC-011-0-3.jpg",
+          "TC-011-0-4.jpg"
+        ],
+        "TC-012": [
+          "TC-012-0-0.jpg",
+          "TC-012-0-1.jpg",
+          "TC-012-0-2.jpg",
+          "TC-012-0-3.jpg"
+        ],
+        "TC-013": [
+          "TC-013-0-0.jpg",
+          "TC-013-0-1.jpg",
+          "TC-013-0-2.jpg",
+          "TC-013-0-3.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:35:37.237Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-001",
+      "caseId": "TC-001",
+      "title": "Seite /todomvc/#/ hat keine schweren Barrieren",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-003",
+      "error": "Error: Diese Barrieren wurden gefunden\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 3\n\n- Array []\n+ Array [\n+   \"color-contrast: Elements must meet minimum color contrast ratio thresholds (4×, z. B. h1)\",\n+ ]",
+      "image": "TC-001-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Produktfehler",
+      "repair": null,
+      "flaky": false,
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "failedIndex": 1
+    }
+  ],
+  "ai": {
+    "calls": 5,
+    "input": 12529,
+    "output": 8937,
+    "notes": [],
+    "by": {
+      "management": {
+        "calls": 1,
+        "input": 1078,
+        "output": 774
+      },
+      "design": {
+        "calls": 4,
+        "input": 11451,
+        "output": 8163
+      }
+    }
+  },
+  "trials": {
+    "design": {
+      "at": "2026-12-27T16:37:31.940Z",
+      "config": "KI claude-opus-5-6, Aufwand medium · maxCases 10 · Skills: grenzwertanalyse@10601977",
+      "items": [
+        {
+          "title": "Einzelnen Task anlegen",
+          "detail": "Äquivalenzklassenbildung · Seite /todomvc/#/ öffnen → „What needs to be done?“ mit „Milch kaufen“ ausfüllen → In „What needs to be done?“ die Eingabetaste drücken → Der Text „Milch kaufen“ ist sichtbar"
+        },
+        {
+          "title": "Mehrere Tasks nacheinander anlegen",
+          "detail": "Intuitive Testfallermittlung · Seite /todomvc/#/ öffnen → „What needs to be done?“ mit „Bericht schreiben“ ausfüllen → In „What needs to be done?“ die Eingabetaste drücken → „What needs to be done?“ mit „Termin absagen“ ausfüllen → In „What needs to be done?“ die Eingabetaste drücken → Der Text „Bericht schreiben“ ist sichtbar → Der Text „Termin absagen“ ist sichtbar"
+        },
+        {
+          "title": "Task mit Umlauten und Sonderzeichen anlegen",
+          "detail": "Äquivalenzklassenbildung · Seite /todomvc/#/ öffnen → „What needs to be done?“ mit „Äpfel & Nüsse für 5 € (süß)“ ausfüllen → In „What needs to be done?“ die Eingabetaste drücken → Der Text „Äpfel & Nüsse für 5 € (süß)“ ist sichtbar"
+        },
+        {
+          "title": "Task mit langem Text anlegen",
+          "detail": "Intuitive Testfallermittlung · Seite /todomvc/#/ öffnen → „What needs to be done?“ mit „Unterlagen für das Projekttreffen am Montag zusammenstellen, an alle Teilnehmenden verschicken, Rückfragen sammeln und die Ergebnisse anschließend im Protokoll festhalten“ ausfüllen → In „What needs to be done?“ die Eingabetaste drücken → Der Text „Unterlagen für das Projekttreffen am Montag zusammenstellen, an alle Teilnehmenden verschicken, Rückfragen sammeln und die Ergebnisse anschließend im Protokoll festhalten“ ist sichtbar"
+        }
+      ],
+      "rejected": []
+    }
+  },
+  "tasks": [
+    {
+      "id": "A-001",
+      "text": "Identifiziere kritsiche testfälle und implementiere sie im testplan",
+      "at": "2026-12-27T16:33:48.299Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [],
+      "recommendation": "Beginne mit den beiden empfohlenen Testfällen zum Anlegen von Tasks, denn ohne diese Funktion ist keine andere nutzbar. Die ebenso kritischen Funktionen Erledigen, Anzeigen und Ausblenden decken diese Vorschläge noch nicht ab. In den vorliegenden Daten ist nur das Eingabefeld erfasst, die nötigen Bedienelemente fehlen. Lass die Seite deshalb als Nächstes mit mindestens einem angelegten Task erneut erkunden und ergänze dann diese Testfälle.",
+      "openPoints": [
+        "Erledigen (R-03): Es ist kein Bedienelement zum Abhaken eines Tasks erfasst. Nötig ist eine Erkundung der Seite mit mindestens zwei angelegten Tasks, um auch die Zuordnung zum richtigen Task zu prüfen.",
+        "Anzeigen und Ausblenden (R-04): Es sind keine Bedienelemente dafür erfasst. Nötig ist eine Erkundung mit je einem offenen und einem erledigten Task.",
+        "Die Anforderung lässt offen, was Anzeigen und Ausblenden genau bedeutet, z. B. welche Tasks nach welchem Kriterium ausgeblendet werden.",
+        "Bearbeiten per Doppelklick (R-07): Der Doppelklick steht als Testschritt nicht zur Verfügung, und Task-Einträge sind nicht als Elemente erfasst.",
+        "Neuladen (R-08): Ein erneutes Laden der Seite steht als Testschritt nicht zur Verfügung. Außerdem fehlt die Angabe, ob Tasks danach erhalten bleiben sollen.",
+        "Leere Eingabe: Es ist nicht festgelegt, ob leere Tasks abgelehnt werden müssen. Der Testfall dazu prüft nur, dass danach weiter Tasks angelegt werden können.",
+        "Leerzeichen am Rand: Es ist nicht festgelegt, ob sie entfernt werden sollen. Der Testfall dazu prüft nur, dass der eigentliche Text angezeigt wird.",
+        "Textlänge: Es ist keine minimale oder maximale Länge angegeben, daher gibt es keinen Testfall an einer Längengrenze."
+      ],
+      "proposals": [
+        {
+          "id": "V-01",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task nach leerer Eingabe anlegen",
+            "condition": "Nach dem Absenden eines leeren Eingabefelds lässt sich weiterhin ein gültiger Task anlegen",
+            "technique": "Intuitive Testfallermittlung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Rechnung prüfen"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Rechnung prüfen"
+              },
+              {
+                "type": "visible",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Versehentliches Absenden ohne Text ist ein häufiger Bedienfehler und darf das Anlegen nicht blockieren.",
+          "status": "uebernommen",
+          "caseId": "TC-010"
+        },
+        {
+          "id": "V-02",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Eingabe vor dem Absenden korrigieren",
+            "condition": "Wird der Text vor dem Absenden ersetzt, wird der Task mit dem zuletzt eingegebenen Text angelegt",
+            "technique": "Intuitive Testfallermittlung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Milch kaufen"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Brot holen"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Brot holen"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Korrekturen beim Tippen sind alltäglich, und ein veralteter Text würde einen falschen Task erzeugen.",
+          "status": "uebernommen",
+          "caseId": "TC-011"
+        },
+        {
+          "id": "V-03",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task nur aus Ziffern anlegen",
+            "condition": "Gültige Klasse: Text, der ausschließlich aus Ziffern besteht, wird unverändert als Task angezeigt",
+            "technique": "Äquivalenzklassenbildung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "0012345"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "0012345"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": false,
+          "reason": "Der Fall deckt verlorene führende Nullen auf, kommt im Alltag aber seltener vor.",
+          "status": "uebernommen",
+          "caseId": "TC-012"
+        },
+        {
+          "id": "V-04",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task mit Leerzeichen am Anfang und Ende anlegen",
+            "condition": "Gültige Klasse: Text mit Leerzeichen am Rand wird als Task angelegt, der eigentliche Text bleibt vollständig",
+            "technique": "Äquivalenzklassenbildung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "  Arzt anrufen  "
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Arzt anrufen"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": false,
+          "reason": "Solche Leerzeichen entstehen oft beim Kopieren, der mögliche Schaden ist aber gering.",
+          "status": "uebernommen",
+          "caseId": "TC-013"
+        }
+      ]
+    },
+    {
+      "id": "A-002",
+      "text": "Hast du weitere Tests?",
+      "at": "2026-12-27T16:53:23.339Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [],
+      "recommendation": "Ja, aber mit den erkundeten Daten sind nur noch wenige sinnvolle Tests möglich, denn das Anlegen von Tasks ist schon gut abgedeckt. Beginne mit dem Task, der spitze Klammern enthält, weil dabei Text verloren gehen oder verändert erscheinen kann. Wichtiger als weitere Anlege-Tests ist danach, die Seite mit mindestens einem vorhandenen Task erneut zu erkunden. Erst dann lassen sich Erledigen, Anzeigen und Ausblenden testen, die bisher ungeprüft sind.",
+      "openPoints": [
+        "Erledigen von Tasks (R-03) ist nicht testbar: In den Daten fehlt ein Bedienelement dafür. Die Seite sollte mit mindestens zwei angelegten Tasks neu erkundet werden.",
+        "Anzeigen und Ausblenden (R-04) ist nicht testbar: Es wurden keine Filter oder Schaltflächen erfasst. Offen ist auch, welche Tasks jeweils ein- oder ausgeblendet werden sollen.",
+        "Bearbeiten per Doppelklick (R-07) steht auf der Seite, ist aber nicht testbar: Doppelklick gehört nicht zu den verfügbaren Aktionen, und das Task-Element hat keine Referenz.",
+        "Erhalt nach dem Neuladen (R-08) ist nicht testbar: Es gibt keine Aktion zum Neuladen, und die Anforderungen sagen nicht, ob Tasks erhalten bleiben sollen.",
+        "Zwei Tasks mit gleichem Text: Es fehlt die Angabe, ob das erlaubt ist. Die Anzahl gleicher Einträge lässt sich mit den verfügbaren Prüfungen zudem nicht feststellen.",
+        "Eingabe nur aus Leerzeichen: Es fehlt die Angabe, ob sie abgelehnt werden soll. Der Testfall dazu prüft deshalb nur, ob danach ein gültiger Task angelegt werden kann.",
+        "Eine maximale Textlänge ist weder am Feld noch in den Anforderungen angegeben, daher gibt es keinen Grenzwerttest."
+      ],
+      "proposals": [
+        {
+          "id": "V-01",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task mit spitzen Klammern unverändert anzeigen",
+            "condition": "Text, der wie eine Formatierung aussieht, wird als normaler Task-Text angelegt und vollständig angezeigt",
+            "technique": "Intuitive Testfallermittlung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Testtask <b>fett</b> Ende"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Testtask <b>fett</b> Ende"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Text in spitzen Klammern kann als Formatierung gedeutet werden und dann im angezeigten Task fehlen.",
+          "status": "uebernommen",
+          "caseId": "TC-014"
+        },
+        {
+          "id": "V-02",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task nach Eingabe nur aus Leerzeichen anlegen",
+            "condition": "Nach dem Absenden einer Eingabe nur aus Leerzeichen lässt sich weiterhin ein gültiger Task anlegen",
+            "technique": "Äquivalenzklassenbildung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "   "
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Testtask nach Leerzeichen"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Testtask nach Leerzeichen"
+              },
+              {
+                "type": "visible",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Leerzeichen sind eine eigene Eingabeklasse, die der vorhandene Test mit leerer Eingabe nicht abdeckt.",
+          "status": "uebernommen",
+          "caseId": "TC-015"
+        },
+        {
+          "id": "V-03",
+          "case": {
+            "riskId": "R-02",
+            "path": "/todomvc/#/",
+            "title": "Task mit Emoji anlegen",
+            "condition": "Emoji im Freitext werden beim Anlegen unverändert übernommen",
+            "technique": "Äquivalenzklassenbildung",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/todomvc/#/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                },
+                "value": "Testtask 🚀 Rakete"
+              },
+              {
+                "type": "enter",
+                "target": {
+                  "placeholder": "What needs to be done?",
+                  "desc": "What needs to be done?"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "text",
+                "value": "Testtask 🚀 Rakete"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": false,
+          "reason": "Emoji ergänzen die vorhandenen Tests mit Umlauten und Sonderzeichen, ein Fehler ist hier aber weniger wahrscheinlich.",
+          "status": "uebernommen",
+          "caseId": "TC-016"
+        }
+      ]
+    }
+  ],
+  "agentConfig": {
+    "management": {
+      "limits": {
+        "maxRisks": 5
+      },
+      "model": null,
+      "effort": "medium",
+      "skills": [
+        "formulare",
+        "grenzwertanalyse",
+        "risikobewertung"
+      ]
+    },
+    "design": {
+      "limits": {
+        "maxCases": 10
+      },
+      "model": null,
+      "effort": "medium",
+      "skills": [
+        "formulare",
+        "grenzwertanalyse",
+        "risikobewertung"
+      ]
+    }
+  }
+}

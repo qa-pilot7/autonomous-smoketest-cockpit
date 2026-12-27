@@ -1,0 +1,538 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: TC-009.spec.ts >> TC-009 Quicktipp-Angebote nennen den Preis inklusive Gebühren
+- Location: data/projekte/www-lotto-brandenburg-de-0a433e/tests/TC-009.spec.ts:9:1
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator:  getByText('inkl. Gebühren').first()
+Expected: visible
+Received: hidden
+Timeout:  8000ms
+
+Call log:
+  - Expect "toBeVisible" getByText('inkl. Gebühren').first() with timeout 8000ms
+  - waiting for getByText('inkl. Gebühren').first()
+    18 × locator resolved to <p class="text text--small feetext">inkl. Gebühren</p>
+       - unexpected value "hidden"
+
+```
+
+```yaml
+- banner:
+  - navigation:
+    - link "Zum Warenkorb":
+      - /url: /warenkorb
+    - button "Navigation öffnen"
+- main:
+  - region "Karussell über unsere Glücksspiele":
+    - button "Mehr lesen im Lotto-Slide":
+      - img "LOTTO 6aus49"
+      - text: "Jackpot: Wird ermittelt"
+    - button "Mehr lesen im Eurojackpot-Slide" [expanded]:
+      - paragraph: Dienstag 29.12.2026 18:40
+      - img "Eurojackpot"
+      - text: "Jackpot: 79 Millionen"
+      - link "Jetzt Eurojackpot spielen":
+        - /url: /eurojackpot
+        - text: Jetzt Spielen
+      - link "7 Quicktipps für das Spiel Eurojackpot in den Warenkorb legen":
+        - /url: /warenkorb
+        - text: 1 Ziehung 7er Quicktipp
+        - paragraph: Di. 29.12. Spiel 77, SUPER 6
+        - text: 18,25 €
+        - paragraph: inkl. Gebühren
+      - link "11 Quicktipps für das Spiel Eurojackpot in den Warenkorb legen":
+        - /url: /warenkorb
+        - text: 1 Ziehung 11er Quicktipp
+        - paragraph: Di. 29.12. Spiel 77, SUPER 6
+        - text: 26,25 €
+        - paragraph: inkl. Gebühren
+      - link "Eurojackpot Zahlen und Quoten der letzten Ziehungen - jetzt online spielen":
+        - /url: "/eurojackpot/#quoten "
+        - text: Quoten
+      - paragraph: "Eurojackpot: Chance 1:140 Mio. Ab 18 Jahren! Spielen kann süchtig machen."
+    - button "Mehr lesen im Gluecksspirale-Slide":
+      - img "GlücksSpirale"
+      - text: 1,2 Mio. € Sofort + 5.000 € monatlich 20 Jahre lang
+    - button "Mehr lesen im Keno-Slide":
+      - img "KENO"
+      - text: "Täglich: 1 Million"
+    - button "Mehr lesen im Extra-Slide":
+      - 'img "Ein Los - zwei Chancen: Die Glücksrakete 2026"'
+      - heading "Ein Los" [level=4]
+      - heading "-" [level=5]
+      - paragraph:
+        - strong: zwei Chancen
+      - paragraph
+      - paragraph
+      - paragraph:
+        - strong
+      - strong
+      - paragraph:
+        - strong
+      - paragraph
+      - paragraph
+  - article
+  - paragraph
+  - img "Person in gelbem Outfit mit rotem Shirt hebt die Hand vor gelbem Hintergrund. Daneben steht der Schriftzug „Unser Ernst, dein Glück.“"
+  - heading "Gewinnprüfung" [level=2]:
+    - figure:
+      - paragraph: Seriös. Zuverlässig. Sicher. Seit mehr als 30 Jahren.
+      - img "Spielen beim Original"
+    - text: Gewinnprüfung
+  - textbox "Spielauftragsnummer"
+  - text: Spielauftragsnummer
+  - button "Prüfen"
+  - article:
+    - heading "So geht die Gewinnprüfung!" [level=2]
+    - paragraph:
+      - text: Prüfen Sie einen Spielauftrag
+      - strong: nach der ersten Ziehungsteilnahme am nächsten Werktag erst ab 14.00 Uhr
+      - text: "und achten Sie dabei auf Folgendes:"
+    - list:
+      - listitem: » Es können nur Zahlen verarbeitet werden - mischen sich andere Zeichen in die Eingabe, funktioniert es nicht.
+      - listitem: » Die Klammer auf Ihrer Spielquittung zeigt Ihnen die Spielauftragsnummer. Geben Sie diese ein - ohne die letzten drei Ziffern.
+      - listitem: "» Ohne Abtippen gehts auch: Beim Gewinncheck per Mobiltelefon scannen Sie einfach den Barcode auf der Spielquittung."
+  - navigation:
+    - tablist:
+      - listitem:
+        - tab "LOTTO 6aus49" [selected]
+      - listitem:
+        - tab "Eurojackpot"
+      - listitem:
+        - tab "GlücksSpirale"
+      - listitem:
+        - tab "KENO"
+      - listitem:
+        - tab "TOTO"
+  - tabpanel:
+    - heading "LOTTO 6aus49" [level=3]
+    - list:
+      - listitem: "13"
+      - listitem: "14"
+      - listitem: "17"
+      - listitem: "40"
+      - listitem: "45"
+      - listitem: "48"
+      - listitem: 0 Superzahl
+    - text: SUPER 6
+    - list:
+      - listitem: "5"
+      - listitem: "0"
+      - listitem: "9"
+      - listitem: "0"
+      - listitem: "2"
+      - listitem: "8"
+    - text: Spiel 77
+    - list:
+      - listitem: "5"
+      - listitem: "8"
+      - listitem: "6"
+      - listitem: "2"
+      - listitem: "4"
+      - listitem: "0"
+      - listitem: "0"
+    - text: Weitere Ziehungen
+    - combobox "Weitere Ziehungen":
+      - option "Sa. 26.12.2026" [selected]
+      - option "Mi. 23.12.2026"
+      - option "Sa. 19.12.2026"
+      - option "Mi. 16.12.2026"
+      - option "Sa. 12.12.2026"
+      - option "Mi. 09.12.2026"
+      - option "Sa. 05.12.2026"
+      - option "Mi. 02.12.2026"
+      - option "Sa. 28.11.2026"
+      - option "Mi. 25.11.2026"
+      - option "Sa. 21.11.2026"
+      - option "Mi. 18.11.2026"
+      - option "Sa. 14.11.2026"
+      - option "Mi. 11.11.2026"
+      - option "Sa. 07.11.2026"
+      - option "Mi. 04.11.2026"
+      - option "Sa. 31.10.2026"
+      - option "Mi. 28.10.2026"
+      - option "Sa. 24.10.2026"
+      - option "Mi. 21.10.2026"
+      - option "Sa. 17.10.2026"
+      - option "Mi. 14.10.2026"
+      - option "Sa. 10.10.2026"
+      - option "Mi. 07.10.2026"
+      - option "Sa. 03.10.2026"
+      - option "Mi. 30.09.2026"
+      - option "Sa. 26.09.2026"
+      - option "Mi. 23.09.2026"
+      - option "Sa. 19.09.2026"
+      - option "Mi. 16.09.2026"
+      - option "Sa. 12.09.2026"
+      - option "Mi. 09.09.2026"
+      - option "Sa. 05.09.2026"
+      - option "Mi. 02.09.2026"
+      - option "Sa. 29.08.2026"
+      - option "Mi. 26.08.2026"
+      - option "Sa. 22.08.2026"
+      - option "Mi. 19.08.2026"
+      - option "Sa. 15.08.2026"
+      - option "Mi. 12.08.2026"
+      - option "Sa. 08.08.2026"
+      - option "Mi. 05.08.2026"
+      - option "Sa. 01.08.2026"
+      - option "Mi. 29.07.2026"
+      - option "Sa. 25.07.2026"
+      - option "Mi. 22.07.2026"
+      - option "Sa. 18.07.2026"
+      - option "Mi. 15.07.2026"
+      - option "Sa. 11.07.2026"
+      - option "Mi. 08.07.2026"
+      - option "Sa. 04.07.2026"
+      - option "Mi. 01.07.2026"
+      - option "Sa. 27.06.2026"
+      - option "Mi. 24.06.2026"
+      - option "Sa. 20.06.2026"
+      - option "Mi. 17.06.2026"
+      - option "Sa. 13.06.2026"
+      - option "Mi. 10.06.2026"
+      - option "Sa. 06.06.2026"
+      - option "Mi. 03.06.2026"
+      - option "Sa. 30.05.2026"
+      - option "Mi. 27.05.2026"
+      - option "Sa. 23.05.2026"
+      - option "Mi. 20.05.2026"
+      - option "Sa. 16.05.2026"
+      - option "Mi. 13.05.2026"
+      - option "Sa. 09.05.2026"
+      - option "Mi. 06.05.2026"
+      - option "Sa. 02.05.2026"
+      - option "Mi. 29.04.2026"
+      - option "Sa. 25.04.2026"
+      - option "Mi. 22.04.2026"
+      - option "Sa. 18.04.2026"
+      - option "Mi. 15.04.2026"
+      - option "Sa. 11.04.2026"
+      - option "Mi. 08.04.2026"
+      - option "Sa. 04.04.2026"
+      - option "Mi. 01.04.2026"
+      - option "Sa. 28.03.2026"
+      - option "Mi. 25.03.2026"
+      - option "Sa. 21.03.2026"
+      - option "Mi. 18.03.2026"
+      - option "Sa. 14.03.2026"
+      - option "Mi. 11.03.2026"
+      - option "Sa. 07.03.2026"
+      - option "Mi. 04.03.2026"
+      - option "Sa. 28.02.2026"
+      - option "Mi. 25.02.2026"
+      - option "Sa. 21.02.2026"
+      - option "Mi. 18.02.2026"
+      - option "Sa. 14.02.2026"
+      - option "Mi. 11.02.2026"
+      - option "Sa. 07.02.2026"
+      - option "Mi. 04.02.2026"
+      - option "Sa. 31.01.2026"
+      - option "Mi. 28.01.2026"
+      - option "Sa. 24.01.2026"
+      - option "Mi. 21.01.2026"
+      - option "Sa. 17.01.2026"
+      - option "Mi. 14.01.2026"
+      - option "Sa. 10.01.2026"
+      - option "Mi. 07.01.2026"
+      - option "Sa. 03.01.2026"
+      - option "Weitere Ziehungen"
+    - link "LOTTO 6aus49 Details":
+      - /url: /lotto/zahlen-quoten
+      - text: Details
+    - link "LOTTO 6aus49 spielen":
+      - /url: /lotto
+      - text: Spielen
+  - heading "Jackpot-Abo" [level=3]
+  - paragraph: Automatisch ab einem Jackpot von 5 Mio. € mitspielen. Einfach Jackpot-Abo auf dem Spielschein ankreuzen.
+  - link "Jackpot-Abo individuell für LOTTO 6aus49 einrichten":
+    - /url: /lotto
+    - text: LOTTO 6aus49
+  - img "Gewinnzahlen, Gewinnalarm- Stilisierte Illustration einer Frau mit Fernglas, die auf einem gelben Kreis sitzt und in die Ferne schaut, während Vögel im Hintergrund fliegen."
+  - img "Verwendung der Spieleinnahmen bei LOTTO Brandenburg Die Grafik zeigt die Verteilung der Spieleinnahmen. 50 Prozent werden als Gewinne an die Spielteilnehmenden ausgeschüttet. 20 Prozent fließen in Maßnahmen für Denkmalschutz, Kultur, Sport, Soziales und Umwelt.": "Verteilung der Spieleinsätze: 50 Prozent werden als Gewinne an die Spielteilnehmenden ausgeschüttet. 20 Prozent fließen in Maßnahmen für Denkmalschutz, Kultur, Sport, Soziales und Umwelt."
+  - heading "Ihr Einsatz für Brandenburg" [level=2]
+  - paragraph: Das Lottospiel ist mit einem gesetzlich verankerten Beitrag zum Gemeinwohl im Land Brandenburg verbunden. Jährlich fließen rund 45 Millionen Euro an die Landesregierung zur Förderung gemeinnütziger und sonstiger im öffentlichen Interesse liegenden Zwecke.
+  - link "Mehr":
+    - /url: /lotto-foerdert
+  - img "News, Tipps Lotto Brandenburg Werbung mit dem Slogan 'Und wer tut mal was fürs Land?' und dem Hinweis auf die News rund ums Lottospiel. Eine stilisierte Frau schaut aus dem Fenster."
+  - paragraph: Wir alle beim Lottospiel! Hier die News ...
+  - article:
+    - link "Symbolbild Quotenermittlung findet regulär statt Frohe Weihnachten wünscht Lotto Brandenburg Lotto Brandenburg wünscht ein frohes Weihnachtsfest, erholsame Feiertage und viele schöne Momente im Kreise Ihrer Liebsten. Möge das Glück Sie nicht nur an den Feiertagen, sondern auch im neuen Jahr begleiten! Mehr":
+      - /url: /newsroom/news/Frohe-Weihnachten-und-glueckliche-Feiertage
+      - img "Symbolbild"
+      - text: Quotenermittlung findet regulär statt
+      - heading "Frohe Weihnachten wünscht Lotto Brandenburg" [level=3]
+      - paragraph: Lotto Brandenburg wünscht ein frohes Weihnachtsfest, erholsame Feiertage und viele schöne Momente im Kreise Ihrer Liebsten. Möge das Glück Sie nicht nur an den Feiertagen, sondern auch im neuen Jahr begleiten!
+      - text: Mehr
+  - article:
+    - 'link "Symbolbild Zwei sechsstellige Gewinne Weihnachtsglück in Brandenburg Vorweihnachtlicher Geldsegen in Brandenburg: Mehrere Glückspilze räumten am Wochenende mehr als 5.000 Euro ab. Das größte Glück gab es dabei in Oranienburg und in der Prignitz. Mehr"':
+      - /url: /newsroom/news/Weihnachtsglueck-in-Brandenburg-212
+      - img "Symbolbild"
+      - text: Zwei sechsstellige Gewinne
+      - heading "Weihnachtsglück in Brandenburg" [level=3]
+      - paragraph: "Vorweihnachtlicher Geldsegen in Brandenburg: Mehrere Glückspilze räumten am Wochenende mehr als 5.000 Euro ab. Das größte Glück gab es dabei in Oranienburg und in der Prignitz."
+      - text: Mehr
+  - article:
+    - link "Tolle Ideen ganz ohne Weihnachtsstress Glücksmomente mit unseren Geschenktipps Die Blätter fallen, der Herbst verwandelt sich in Winter und bald schon steht Weihnachten vor der Tür. Mit dem Advent beginnt erneut die Zeit der Besinnlichkeit und des Schenkens. Für schöne und stressfreie Geschenke voller Glück haben wir ein paar passende Vorschläge gesammelt. Mehr":
+      - /url: /newsroom/tipps/geschenktipps
+      - text: Tolle Ideen ganz ohne Weihnachtsstress
+      - heading "Glücksmomente mit unseren Geschenktipps" [level=3]
+      - paragraph: Die Blätter fallen, der Herbst verwandelt sich in Winter und bald schon steht Weihnachten vor der Tür. Mit dem Advent beginnt erneut die Zeit der Besinnlichkeit und des Schenkens. Für schöne und stressfreie Geschenke voller Glück haben wir ein paar passende Vorschläge gesammelt.
+      - text: Mehr
+  - img "LOTTO 6aus49"
+  - paragraph: "Jetzt noch einen Quicktipp für Mittwoch 17:55 Uhr abgeben:"
+  - heading "Der Jackpot steht noch nicht fest." [level=2]
+  - article
+- contentinfo:
+  - heading "Filialfinder" [level=3]
+  - textbox "PLZ / Ort"
+  - text: PLZ / Ort
+  - button "Finden Sie den Lotto-Shop in Ihrer Nähe": Finden
+  - heading "Newsletter + Infoservice" [level=3]
+  - paragraph: Verpassen Sie keinen hohen Jackpot mehr oder lassen Sie sich informieren über Sonderauslosungen und Produktneuerungen.
+  - link "Newsletter bestellen - Lotto Brandenburg informiert Sie regelmäßig über besondere Jackpothöhen und Sonderauslosungen - hier anmelden":
+    - /url: /newsletter
+    - text: Newsletter
+  - heading "Kundenservice" [level=3]
+  - link "+49 331 6456-777":
+    - /url: tel:+49 331 6456-777
+  - paragraph: Mo. – Fr. 08:00 – 16:30 Uhr
+  - link "Senden Sie uns Ihre Anfrage":
+    - /url: /kontakt
+    - text: Kontakt
+  - heading "Häufige Fragen" [level=3]
+  - paragraph:
+    - text: Alle wichtigen
+    - link "Antworten":
+      - /url: https://www.lotto-brandenburg.de/service/faq
+    - text: rund um unser Spielangebot.
+  - navigation:
+    - list:
+      - listitem:
+        - link "Der offizielle Facebook Kanal von Lotto Brandenburg":
+          - /url: https://www.facebook.com/lottobrandenburg
+      - listitem:
+        - link "Der offizielle Instagram Kanal von Lotto Brandenburg":
+          - /url: https://www.instagram.com/lottobrandenburg/
+      - listitem:
+        - link "Der offizielle YouTube Kanal von Lotto Brandenburg":
+          - /url: https://www.youtube.com/channel/UCQCUw4iXl4z8BKRDx05uEig
+      - listitem:
+        - link "Der offizielle LinkedIn Kanal von Lotto Brandenburg":
+          - /url: https://de.linkedin.com/company/land-brandenburg-lotto-gmbh
+  - list:
+    - listitem:
+      - link "Die Whitelist der Glücksspielanbieter":
+        - /url: https://gluecksspiel-behoerde.de/whitelist
+        - img "GGL Prüfsiegel"
+      - paragraph
+  - heading "BIÖG" [level=3]
+  - paragraph:
+    - text: "LAND BRANDENBURG LOTTO GmbH - lizenzierter Glücksspielanbieter, Bestandteil der Whitelist der GGL. Glücksspielaufsichtsbehörde: Ministerium des Innern und für Kommunales des Landes Brandenburg; Erlaubnis Dok.-Nr.: 2022/088318."
+    - strong: Ab 18 Jahren
+    - text: . Glücksspiel kann süchtig machen. Infos und Hilfe auf
+    - link "www.check-dein-spiel.de":
+      - /url: https://www.check-dein-spiel.de
+  - navigation:
+    - list:
+      - listitem:
+        - link "Verbraucherschutz":
+          - /url: /sonstiges/verbraucherschutz
+      - listitem:
+        - link "Spielerschutz":
+          - /url: /sonstiges/spielerschutz
+      - listitem:
+        - link "Beratung und Hilfe":
+          - /url: /sonstiges/spielerschutz#Beratung
+  - list:
+    - listitem:
+      - img "Lotto - Spielen beim Original"
+    - listitem:
+      - img "TÜV Süd zertifiziert"
+    - listitem:
+      - img "World Lottery Association zertifiziert"
+    - listitem:
+      - img "European Lotteries zertifiziert"
+  - navigation:
+    - heading "LOTTO 6aus49" [level=3]:
+      - link "LOTTO 6aus49":
+        - /url: /lotto
+    - list:
+      - listitem:
+        - link "LOTTO 6aus49 online spielen - zum Spielschein":
+          - /url: /lotto
+          - text: Normalschein
+      - listitem:
+        - link "LOTTO 6aus49 System online spielen - zum System-Spielschein":
+          - /url: /lotto/systemschein
+          - text: Systemschein
+      - listitem:
+        - link "Haben Sie im LOTTO 6aus49 gewonnen? Prüfen Sie hier ihre Spielquittung":
+          - /url: /service/gewinncheck
+          - text: Gewinnprüfung
+      - listitem:
+        - link "Gewinnzahlen und erreichte Gewinnhöhen im Spiel LOTTO 6aus49":
+          - /url: /lotto/zahlen-quoten
+          - text: Zahlen und Quoten
+      - listitem:
+        - link "Welche Zahlen werden bei LOTTO 6aus49 am häufigsten oder seltensten gezogen?":
+          - /url: /lotto/statistik
+          - text: Statistik
+  - navigation:
+    - heading "Eurojackpot" [level=3]:
+      - link "Eurojackpot":
+        - /url: /eurojackpot
+    - list:
+      - listitem:
+        - link "Eurojackpot online spielen - zum Spielschein":
+          - /url: /eurojackpot
+          - text: Eurojackpot Schein
+      - listitem:
+        - link "Haben Sie im Eurojackpot gewonnen? Prüfen Sie hier ihre Spielquittung":
+          - /url: /service/gewinncheck
+          - text: Gewinnprüfung
+      - listitem:
+        - link "Eurojackpot Gewinnzahlen und erreichte Gewinnhöhen":
+          - /url: /eurojackpot/zahlen-quoten
+          - text: Zahlen und Quoten
+      - listitem:
+        - link "Welche Zahlen werden bei Eurojackpot am häufigsten oder seltensten gezogen?":
+          - /url: /eurojackpot/statistik
+          - text: Statistik
+  - navigation:
+    - heading "GlücksSpirale" [level=3]:
+      - link "GlücksSpirale":
+        - /url: /gluecksspirale
+    - list:
+      - listitem:
+        - link "GlücksSpirale online spielen - zum Spielschein":
+          - /url: /gluecksspirale
+          - text: GlücksSpirale Schein
+      - listitem:
+        - link "Haben Sie im GlücksSpirale gewonnen? Prüfen Sie hier ihre Spielquittung":
+          - /url: /service/gewinncheck
+          - text: Gewinnprüfung
+      - listitem:
+        - link "GlücksSpirale Gewinnzahlen und erreichte Gewinnhöhen":
+          - /url: /gluecksspirale/zahlen-quoten
+          - text: Zahlen und Quoten
+  - navigation:
+    - heading "KENO" [level=3]:
+      - link "KENO":
+        - /url: /keno
+    - list:
+      - listitem:
+        - link "KENO online spielen - zum Spielschein":
+          - /url: /keno
+          - text: Keno Schein
+      - listitem:
+        - link "Haben Sie im KENO gewonnen? Prüfen Sie hier ihre Spielquittung":
+          - /url: /service/gewinncheck
+          - text: Gewinnprüfung
+      - listitem:
+        - link "KENO Gewinnzahlen und erreichte Gewinnhöhen":
+          - /url: /keno/zahlen-quoten
+          - text: Zahlen und Quoten
+      - listitem:
+        - link "Welche Zahlen werden bei KENO am häufigsten oder seltensten gezogen?":
+          - /url: /keno/statistik
+          - text: Statistik
+  - navigation:
+    - heading "Über uns" [level=3]
+    - list:
+      - listitem:
+        - link "Das Unternehmen LAND BRANDENBURG LOTTO GmbH stellt sich vor":
+          - /url: /unternehmen
+          - text: Wir stellen uns vor
+      - listitem:
+        - link "Neuigkeiten, Verbraucher-Tipps und Pressemeldungen von Lotto Brandenburg":
+          - /url: /newsroom
+          - text: Aktuelles
+      - listitem:
+        - link "Förderprojekte und Verwendung von Lotto-Mitteln für Brandenburg":
+          - /url: /lotto-foerdert
+          - text: Lotto fördert
+      - listitem:
+        - link "Job und Karriere Angebote - Arbeiten bei Lotto Brandenburg":
+          - /url: /jobs
+          - text: Stellenangebote
+      - listitem:
+        - link "Informationen für unsere Vertriebspartner in den Lotto-Shops":
+          - /url: /vertrieb
+          - text: Vertrieb
+      - listitem:
+        - link "Nehmen Sie Kontakt zu uns auf - jederzeit":
+          - /url: /kontakt
+          - text: Kontakt
+  - list:
+    - listitem:
+      - img "MasterCard"
+    - listitem:
+      - img "Maestro"
+    - listitem:
+      - img "Visa"
+    - listitem:
+      - img "Sepa"
+    - listitem:
+      - img "PayPal"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Lotto Brandenburg":
+          - /url: /
+          - img "Lotto Brandenburg"
+      - listitem:
+        - link "Allgemeine Geschäftsbedingungen":
+          - /url: /sonstiges/agb
+          - text: AGB
+      - listitem:
+        - link "Impressum":
+          - /url: /sonstiges/impressum
+      - listitem:
+        - link "Datenschutzerklärung":
+          - /url: /export/sites/default/sonstiges/teilnahmebedingungen/Datenschutzerklaerung-Lotto-Brandenburg.pdf
+      - listitem:
+        - link "Mehr erfahren über Barrierefreiheit bei Lotto Brandenburg":
+          - /url: /sonstiges/barrierefreiheit
+          - text: Barrierefreiheit
+      - listitem:
+        - link "Sitemap":
+          - /url: /sitemap
+      - listitem:
+        - button "Konfiguration der Privatsphäre-Einstellungen": Privatsphäre
+  - paragraph: © Lotto Brandenburg – Alle Angaben ohne Gewähr.
+```
+
+# Test source
+
+```ts
+  1  | // Erzeugt vom E2E-Agenten aus dem freigegebenen Testfall TC-009. Änderungen hier werden beim nächsten Lauf überschrieben.
+  2  | // Risiko:        R-05 Preis des Spielauftrags ist falsch oder weicht zwischen Angebot und Checkout ab
+  3  | // Testbedingung: Die Startseite zeigt zu den Quicktipps einen Preis mit Gebührenhinweis. Die Beträge vergleicht ein Mensch mit dem gültigen Tarif.
+  4  | // Testverfahren: Checklistenbasiertes Testen
+  5  | import { test, expect } from "../../../../runner/cockpit.ts";
+  6  | 
+  7  | test.use({ caseInfo: { id: "TC-009", riskId: "R-05", risk: "Preis des Spielauftrags ist falsch oder weicht zwischen Angebot und Checkout ab", level: 6, technique: "Checklistenbasiertes Testen", readOnly: true } });
+  8  | 
+  9  | test("TC-009 Quicktipp-Angebote nennen den Preis inklusive Gebühren", async ({ page, cockpit }) => {
+  10 |   await cockpit.step(0, "Seite /home öffnen", () => cockpit.open("/home"));
+  11 | 
+  12 |   // Erwartetes Ergebnis
+  13 |   await cockpit.step(1, "Der Text „7er QUICKTIPP“ ist sichtbar", () => expect(page.getByText("7er QUICKTIPP").first()).toBeVisible());
+  14 |   await cockpit.step(2, "Der Text „11er QUICKTIPP“ ist sichtbar", () => expect(page.getByText("11er QUICKTIPP").first()).toBeVisible());
+> 15 |   await cockpit.step(3, "Der Text „inkl. Gebühren“ ist sichtbar", () => expect(page.getByText("inkl. Gebühren").first()).toBeVisible());
+     |                                                                                                                          ^ Error: expect(locator).toBeVisible() failed
+  16 | });
+  17 | 
+```

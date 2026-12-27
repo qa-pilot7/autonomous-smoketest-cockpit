@@ -1,0 +1,12 @@
+{
+  "id": "e2e",
+  "name": "E2E-Tests",
+  "order": 3,
+  "may": "Freigegebene Testfälle ausführen, Belege sammeln, Ersatz für fehlende Elemente vorschlagen.",
+  "never": "Erwartete Ergebnisse ändern, riskante Testfälle wiederholen, Abweichungen schließen.",
+  "todo": { "tab": "abweichungen", "label": "Abweichungen einordnen" },
+  "capabilities": ["tests.run"],
+  "ai": null,
+  "limits": { "retries": { "label": "Wiederholungen harmloser Tests nach einem Fehler", "default": 1, "min": 0, "max": 2 } },
+  "skills": []
+}

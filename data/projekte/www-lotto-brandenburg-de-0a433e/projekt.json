@@ -1,0 +1,3609 @@
+{
+  "id": "www-lotto-brandenburg-de-0a433e",
+  "name": "www.lotto-brandenburg.de",
+  "baseUrl": "https://www.lotto-brandenburg.de/home",
+  "allowedHosts": [
+    "www.lotto-brandenburg.de"
+  ],
+  "maxPages": 3,
+  "rejectCookieBanner": true,
+  "useAi": true,
+  "requirements": "Der Anwender kann Lotto Spielen oder sich anmelden oder registrieren zu müssen. Das wird erst beim checkout verlangt.",
+  "createdAt": "2026-12-27T16:39:17.375Z",
+  "phase": "testfaelle",
+  "notice": null,
+  "exploration": {
+    "pages": [
+      {
+        "id": "S1",
+        "url": "https://www.lotto-brandenburg.de/home",
+        "path": "/home",
+        "status": 200,
+        "loadMs": 978,
+        "errors": [],
+        "blockedWrites": 6,
+        "blockedByBotProtection": false,
+        "linkCount": 212,
+        "safeLinks": [
+          "https://www.lotto-brandenburg.de/registration",
+          "https://www.lotto-brandenburg.de/newsroom",
+          "https://www.lotto-brandenburg.de/lotto-foerdert",
+          "https://www.lotto-brandenburg.de/kontakt",
+          "https://www.lotto-brandenburg.de/home",
+          "https://www.lotto-brandenburg.de/lotto",
+          "https://www.lotto-brandenburg.de/lotto/systemschein",
+          "https://www.lotto-brandenburg.de/lotto/zahlen-quoten",
+          "https://www.lotto-brandenburg.de/lotto/gewinncheck",
+          "https://www.lotto-brandenburg.de/lotto/gewinnchancen",
+          "https://www.lotto-brandenburg.de/lotto/preis",
+          "https://www.lotto-brandenburg.de/lotto/spielinformationen-normalspiel",
+          "https://www.lotto-brandenburg.de/lotto/statistik",
+          "https://www.lotto-brandenburg.de/lotto/",
+          "https://www.lotto-brandenburg.de/eurojackpot",
+          "https://www.lotto-brandenburg.de/eurojackpot/zahlen-quoten",
+          "https://www.lotto-brandenburg.de/eurojackpot/gewinncheck",
+          "https://www.lotto-brandenburg.de/eurojackpot/gewinnchancen",
+          "https://www.lotto-brandenburg.de/eurojackpot/preise",
+          "https://www.lotto-brandenburg.de/eurojackpot/spielinformationen",
+          "https://www.lotto-brandenburg.de/eurojackpot/statistik",
+          "https://www.lotto-brandenburg.de/eurojackpot/spielinformationen-eurojackpot-system",
+          "https://www.lotto-brandenburg.de/eurojackpot/",
+          "https://www.lotto-brandenburg.de/gluecksspirale",
+          "https://www.lotto-brandenburg.de/gluecksspirale/jahreslos",
+          "https://www.lotto-brandenburg.de/gluecksspirale/zahlen-quoten",
+          "https://www.lotto-brandenburg.de/gluecksspirale/gewinncheck",
+          "https://www.lotto-brandenburg.de/gluecksspirale/gewinnchancen",
+          "https://www.lotto-brandenburg.de/gluecksspirale/preise",
+          "https://www.lotto-brandenburg.de/gluecksspirale/spielinformationen",
+          "https://www.lotto-brandenburg.de/keno",
+          "https://www.lotto-brandenburg.de/keno/zahlen-quoten",
+          "https://www.lotto-brandenburg.de/keno/gewinncheck",
+          "https://www.lotto-brandenburg.de/keno/gewinnchancen",
+          "https://www.lotto-brandenburg.de/keno/preise",
+          "https://www.lotto-brandenburg.de/keno/spielinformationen",
+          "https://www.lotto-brandenburg.de/keno/statistik",
+          "https://www.lotto-brandenburg.de/keno/",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/lotto",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/euro",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/spirale",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/keno",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/toto",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/spiel77",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/super6",
+          "https://www.lotto-brandenburg.de/service/zahlen-und-quoten/Rubbellose",
+          "https://www.lotto-brandenburg.de/service/aktionen/_geschenkideen",
+          "https://www.lotto-brandenburg.de/service/aktionen/sonderauslosung",
+          "https://www.lotto-brandenburg.de/service/aktionen/Gewinnspiele",
+          "https://www.lotto-brandenburg.de/service/extras/gewinncheck",
+          "https://www.lotto-brandenburg.de/service/extras/gewinnabholung",
+          "https://www.lotto-brandenburg.de/service/extras/shopfinder",
+          "https://www.lotto-brandenburg.de/service/extras/fragen-und-antworten",
+          "https://www.lotto-brandenburg.de/service/extras/newsletter",
+          "https://www.lotto-brandenburg.de/service/extras/lotto-app",
+          "https://www.lotto-brandenburg.de/service/extras/dauerspiel",
+          "https://www.lotto-brandenburg.de/service/extras/lottocard",
+          "https://www.lotto-brandenburg.de/service/extras/spielerschutz",
+          "https://www.lotto-brandenburg.de/warenkorb",
+          "https://www.lotto-brandenburg.de/landingpages/Gluecksrakete",
+          "https://www.lotto-brandenburg.de/landingpages/Gluecksrakete?etcc_cmp=Gl%C3%BCcksrakete%202026&etcc_med=mobiles%20WM&etcc_par=Webseite",
+          "https://www.lotto-brandenburg.de/newsroom/news/Frohe-Weihnachten-und-glueckliche-Feiertage",
+          "https://www.lotto-brandenburg.de/newsroom/news/Weihnachtsglueck-in-Brandenburg-212",
+          "https://www.lotto-brandenburg.de/newsroom/tipps/geschenktipps",
+          "https://www.lotto-brandenburg.de/newsletter",
+          "https://www.lotto-brandenburg.de/service/faq",
+          "https://www.lotto-brandenburg.de/sonstiges/verbraucherschutz",
+          "https://www.lotto-brandenburg.de/sonstiges/spielerschutz",
+          "https://www.lotto-brandenburg.de/service/gewinncheck",
+          "https://www.lotto-brandenburg.de/unternehmen",
+          "https://www.lotto-brandenburg.de/jobs",
+          "https://www.lotto-brandenburg.de/vertrieb",
+          "https://www.lotto-brandenburg.de/",
+          "https://www.lotto-brandenburg.de/sonstiges/agb",
+          "https://www.lotto-brandenburg.de/sonstiges/impressum",
+          "https://www.lotto-brandenburg.de/export/sites/default/sonstiges/teilnahmebedingungen/Datenschutzerklaerung-Lotto-Brandenburg.pdf",
+          "https://www.lotto-brandenburg.de/sonstiges/barrierefreiheit",
+          "https://www.lotto-brandenburg.de/sitemap"
+        ],
+        "title": "Lotto Brandenburg - online spielen beim Original - sicher, seriös, seit 1991",
+        "lang": "de",
+        "headings": [
+          "Neues Passwort anfordern",
+          "Anmelden zu Ihrem Kunden-Konto",
+          "Anmelden zu Ihrem Kunden-Konto",
+          "Kundenservice",
+          "Willkommen bei Lotto Brandenburg - das Original seit 1991",
+          "Aktuelle Jackpots und Spielangebote",
+          "Aktuelle Jackpots und Spieleangebote",
+          "Zuverlässig und staatlich geprüft seit 1955",
+          "Seriös. Zuverlässig. Sicher. Seit mehr als 30 Jahren. Gewinnprüfung",
+          "So geht die Gewinnprüfung!",
+          "Aktuelle Gewinnzahlen",
+          "Ihr Einsatz für Brandenburg"
+        ],
+        "text": "Anmelden zu Ihrem Kunden-Konto Benutzername / E-Mail-Adresse Passwort Anmelden Passwort vergessen Neu hier? Jetzt registrieren Schließen JACKPOT: WIRD ERMITTELT Dienstag 29.12.2026 18:40 JACKPOT: 79 MILLIONEN JETZT SPIELEN 1 Ziehung 7er QUICKTIPP Di. 29.12. Spiel 77, SUPER 6 18,25 € inkl. Gebühren 1 Ziehung 11er QUICKTIPP Di. 29.12. Spiel 77, SUPER 6 26,25 € inkl. Gebühren QUOTEN Eurojackpot: Chance 1:140 Mio. Ab 18 Jahren! Spielen kann süchtig machen. 1,2 MIO. € SOFORT + 5.000 € MONATLICH 20 Jahre lang TÄGLICH: 1 MILLION Ein Los - zwei Chancen Zuverlässig und staatlich geprüft seit 1955 Seriös. Zuverlässig. Sicher. Seit mehr als 30 Jahren. Gewinnprüfung Spielauftragsnummer PRÜFEN So geht die Gewinnprüfung! Prüfen Sie einen Spielauftrag nach der ersten Ziehungsteilnahme am nächsten Werktag erst ab 14.00 Uhr und achten Sie dabei auf Folgendes: » Es können nur Zahlen verarbeitet werden - mischen sich andere Zeichen in die Eingabe, funktioniert es nicht. » Die Klammer auf Ihrer Spielquittung zeigt Ihnen die Spielauftragsnummer. Geben Sie diese ein - ohne die letzten drei Ziffern. » Ohne Abtippen gehts auch: Beim Gewinncheck per Mobiltelefon scannen Sie einfach den Barcode auf der Spielquittung. LOTTO 6aus49 Weitere Ziehungen Sa. 26.12.2026 Mi. 23.12.2026 Sa. 19.12.2026 Mi. 16.12.2026 Sa. 12.12.2026 Mi. 09.12.2026 Sa. 05.12.2026 Mi. 02.12.2026 Sa. 28.11.2026 Mi. 25.11.2026 Sa. 21.11.2026 Mi. 18.11.2026 Sa. 14.11.2026 Mi. 11.11.2026 Sa. 07.11.2026 Mi. 04.11.2026 Sa. 31.10.2026 Mi.",
+        "forms": [
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "get",
+            "hasAction": false,
+            "role": ""
+          },
+          {
+            "method": "get",
+            "hasAction": false,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "post",
+            "hasAction": true,
+            "role": ""
+          },
+          {
+            "method": "get",
+            "hasAction": true,
+            "role": ""
+          }
+        ],
+        "elements": [
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "text",
+            "label": "Benutzername / E-Mail-Adresse",
+            "text": "",
+            "placeholder": "Benutzername / E-Mail-Adresse",
+            "id": "loginUsername",
+            "name": "username",
+            "testAttr": "",
+            "testId": "",
+            "required": true,
+            "nativeRequired": true,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e1",
+            "target": {
+              "css": "[id=\"loginUsername\"]",
+              "desc": "Benutzername / E-Mail-Adresse"
+            }
+          },
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "password",
+            "label": "Passwort",
+            "text": "",
+            "placeholder": "Passwort",
+            "id": "loginPassword",
+            "name": "password",
+            "testAttr": "",
+            "testId": "",
+            "required": true,
+            "nativeRequired": true,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e2",
+            "target": {
+              "css": "[id=\"loginPassword\"]",
+              "desc": "Passwort"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "",
+            "text": "Anmelden",
+            "placeholder": "",
+            "id": "loginSubmit",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e3",
+            "target": {
+              "css": "[id=\"loginSubmit\"]",
+              "desc": "Anmelden"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Anmeldung",
+            "text": "",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e6",
+            "target": {
+              "role": "button",
+              "name": "Anmeldung",
+              "desc": "Anmeldung"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Navigation öffnen",
+            "text": "",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e7",
+            "target": {
+              "role": "button",
+              "name": "Navigation öffnen",
+              "desc": "Navigation öffnen"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Mehr lesen im Lotto-Slide",
+            "text": "JACKPOT: WIRD ERMITTELT",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e8",
+            "target": {
+              "role": "button",
+              "name": "Mehr lesen im Lotto-Slide",
+              "desc": "Mehr lesen im Lotto-Slide"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Mehr lesen im Eurojackpot-Slide",
+            "text": "Dienstag 29.12.2026 18:40 JACKPOT: 79 MILLIONEN JETZT SPIELEN 1 Ziehung 7er QUIC",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e9",
+            "target": {
+              "role": "button",
+              "name": "Mehr lesen im Eurojackpot-Slide",
+              "desc": "Mehr lesen im Eurojackpot-Slide"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Mehr lesen im Gluecksspirale-Slide",
+            "text": "1,2 MIO. € SOFORT + 5.000 € MONATLICH 20 Jahre lang",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e10",
+            "target": {
+              "role": "button",
+              "name": "Mehr lesen im Gluecksspirale-Slide",
+              "desc": "Mehr lesen im Gluecksspirale-Slide"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Mehr lesen im Keno-Slide",
+            "text": "TÄGLICH: 1 MILLION",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e11",
+            "target": {
+              "role": "button",
+              "name": "Mehr lesen im Keno-Slide",
+              "desc": "Mehr lesen im Keno-Slide"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Mehr lesen im Extra-Slide",
+            "text": "Ein Los - zwei Chancen",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e12",
+            "target": {
+              "role": "button",
+              "name": "Mehr lesen im Extra-Slide",
+              "desc": "Mehr lesen im Extra-Slide"
+            }
+          },
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "text",
+            "label": "Spielauftragsnummer",
+            "text": "",
+            "placeholder": "Spielauftragsnummer",
+            "id": "spielauftragsnummer",
+            "name": "spielauftragsnummer",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 64,
+            "ref": "S1e13",
+            "target": {
+              "css": "[id=\"spielauftragsnummer\"]",
+              "desc": "Spielauftragsnummer"
+            }
+          },
+          {
+            "kind": "field",
+            "tag": "select",
+            "type": "select",
+            "label": "Weitere Ziehungen",
+            "text": "",
+            "placeholder": "",
+            "id": "lottoDraws",
+            "name": "lotto-6aus49-draws",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e20",
+            "target": {
+              "css": "[id=\"lottoDraws\"]",
+              "desc": "Weitere Ziehungen"
+            }
+          },
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "text",
+            "label": "PLZ / Ort",
+            "text": "",
+            "placeholder": "PLZ / Ort",
+            "id": "lottoShop",
+            "name": "q",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 65,
+            "ref": "S1e21",
+            "target": {
+              "css": "[id=\"lottoShop\"]",
+              "desc": "PLZ / Ort"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Finden Sie den Lotto-Shop in Ihrer Nähe",
+            "text": "Finden",
+            "placeholder": "",
+            "id": "",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 65,
+            "ref": "S1e22",
+            "target": {
+              "role": "button",
+              "name": "Finden Sie den Lotto-Shop in Ihrer Nähe",
+              "desc": "Finden Sie den Lotto-Shop in Ihrer Nähe"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "button",
+            "type": "submit",
+            "label": "Konfiguration der Privatsphäre-Einstellungen",
+            "text": "Privatsphäre",
+            "placeholder": "",
+            "id": "last-footer-link",
+            "name": "",
+            "testAttr": "",
+            "testId": "",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": -1,
+            "ref": "S1e23",
+            "target": {
+              "css": "[id=\"last-footer-link\"]",
+              "desc": "Konfiguration der Privatsphäre-Einstellungen"
+            }
+          }
+        ]
+      }
+    ],
+    "skipped": {
+      "robots": 0,
+      "sideEffect": 0,
+      "foreign": 6,
+      "limit": 0
+    },
+    "robots": true,
+    "robotsForbidsStart": false,
+    "at": "2026-12-27T16:40:58.378Z"
+  },
+  "plan": {
+    "basis": "Der Anwender kann Lotto Spielen oder sich anmelden oder registrieren zu müssen. Das wird erst beim checkout verlangt.",
+    "scope": [
+      "/home"
+    ],
+    "notInScope": [
+      "Bereiche hinter einer Anmeldung, ausgenommen die Anmeldung selbst",
+      "Last-, Performance- und Sicherheitstests",
+      "Andere Browser als Chromium, echte Mobilgeräte"
+    ],
+    "approach": "Risikobasierter Systemtest von außen (Black Box). Tests zu hohen Risiken laufen zuerst.",
+    "entry": [
+      "Die Website ist erreichbar und blockiert automatisierte Zugriffe nicht.",
+      "Der Testplan ist freigegeben."
+    ],
+    "exit": [
+      "Alle freigegebenen Testfälle zu hohen Risiken sind ausgeführt.",
+      "Zu hohen Risiken ist keine Abweichung offen oder nicht eingeordnet."
+    ],
+    "approvedAt": "2026-12-27T16:41:23.858Z"
+  },
+  "risks": [
+    {
+      "key": "login",
+      "title": "Anmeldung lässt falsche Personen hinein oder sperrt richtige aus",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Anmeldeformular auf /home gefunden.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-01"
+    },
+    {
+      "key": "barrierefrei",
+      "title": "Menschen mit Einschränkungen können die Website nicht bedienen",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Auf Websites häufig und teils gesetzlich geregelt.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-02"
+    },
+    {
+      "key": "ki1",
+      "title": "Anmeldung wird schon vor dem Checkout verlangt oder fehlt beim Checkout",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Laut Anforderung ist Spielen ohne Konto bis zum Checkout möglich. Eine zu frühe Sperre vertreibt Kunden, eine fehlende Sperre erlaubt Spielaufträge ohne Konto. Hinweis: Der Anforderungstext ist sprachlich unklar („oder“ vermutlich „ohne“), bitte bestätigen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-03"
+    },
+    {
+      "key": "ki2",
+      "title": "Ausgefüllter Tipp geht bei Anmeldung oder Registrierung im Checkout verloren oder ändert sich",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Die Anmeldung erfolgt erst mitten im Spielablauf. Gehen Zahlen, Ziehung oder Zusatzspiele dabei verloren, bricht der Kunde ab oder gibt einen falschen Tipp ab.",
+      "source": "KI",
+      "included": true,
+      "id": "R-04"
+    },
+    {
+      "key": "ki3",
+      "title": "Preis des Spielauftrags ist falsch oder weicht zwischen Angebot und Checkout ab",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Die Startseite nennt Festpreise inkl. Gebühren, z. B. 7er Quicktipp für 18,25 € und 11er für 26,25 €, jeweils mit Spiel 77 und SUPER 6. Anzahl der Tipps, Zusatzspiele und Gebühren müssen durchgängig stimmen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-05"
+    },
+    {
+      "key": "ki4",
+      "title": "Gewinnprüfung liefert zu einer Spielauftragsnummer eine falsche oder unverständliche Auskunft",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Kunden verlassen sich auf das Ergebnis und könnten einen Gewinn übersehen. Von außen prüfbar mit unbekannten Nummern, für Gewinn und Nichtgewinn sind gültige Testnummern nötig.",
+      "source": "KI",
+      "included": true,
+      "id": "R-06"
+    },
+    {
+      "key": "eingaben",
+      "title": "Formulare nehmen ungültige Eingaben an",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Gefundene Formulare mit Eingabefeldern: 2.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-07"
+    },
+    {
+      "key": "links",
+      "title": "Interne Links führen ins Leere",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "212 Links auf den erkundeten Seiten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-08"
+    },
+    {
+      "key": "mobil",
+      "title": "Die Website ist auf dem Smartphone schlecht bedienbar",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Ein großer Teil der Zugriffe kommt vom Smartphone.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-09"
+    },
+    {
+      "key": "ki5",
+      "title": "Jackpot, Ziehungstermin oder Gewinnzahlen sind veraltet oder widersprüchlich",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Die Startseite zeigt Jackpots (auch „WIRD ERMITTELT“), Ziehungstermine und aktuelle Gewinnzahlen mit Auswahl weiterer Ziehungen. Falsche Angaben führen zu Fehlentscheidungen beim Spielen und schaden dem Vertrauen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-10"
+    },
+    {
+      "key": "erreichbar",
+      "title": "Wichtige Seiten sind nicht erreichbar oder leer",
+      "likelihood": 1,
+      "impact": 3,
+      "why": "Erkundete Seiten: 1.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-11"
+    },
+    {
+      "key": "skriptfehler",
+      "title": "Skriptfehler machen Funktionen unbrauchbar",
+      "likelihood": 1,
+      "impact": 2,
+      "why": "Bei der Erkundung nicht aufgetreten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-12"
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC-001",
+      "path": "/home",
+      "title": "Anmeldung ohne Eingaben wird abgewiesen",
+      "condition": "Benutzername leer, Passwort leer",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[id=\"loginSubmit\"]",
+            "desc": "Anmelden"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Anmelden“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "375b5f57485fe311",
+        "at": "2026-12-27T16:41:50.207Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-002",
+      "path": "/home",
+      "title": "Anmeldung ohne Benutzername wird abgewiesen",
+      "condition": "Benutzername leer, Passwort ausgefüllt",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          },
+          "value": "Falsch-123!"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[id=\"loginSubmit\"]",
+            "desc": "Anmelden"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Anmelden“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "c1a6547138aef3c9",
+        "at": "2026-12-27T16:41:51.608Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-003",
+      "path": "/home",
+      "title": "Anmeldung ohne Passwort wird abgewiesen",
+      "condition": "Benutzername ausgefüllt, Passwort leer",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginUsername\"]",
+            "desc": "Benutzername / E-Mail-Adresse"
+          },
+          "value": "qa-cockpit@example.com"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[id=\"loginSubmit\"]",
+            "desc": "Anmelden"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Anmelden“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "f31c9124b1af2c80",
+        "at": "2026-12-27T16:41:52.628Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-004",
+      "path": "/home",
+      "title": "Anmeldung mit unbekanntem Konto wird abgewiesen",
+      "condition": "Benutzername unbekannt, Passwort falsch",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginUsername\"]",
+            "desc": "Benutzername / E-Mail-Adresse"
+          },
+          "value": "qa-cockpit-unbekannt@example.com"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          },
+          "value": "Falsch-123!"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[id=\"loginSubmit\"]",
+            "desc": "Anmelden"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Anmelden“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "13071cf4ad65e274",
+        "at": "2026-12-27T16:41:53.208Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-005",
+      "path": "/home",
+      "title": "Passwort ist bei der Eingabe verdeckt",
+      "condition": "Passwortfeld zeigt keine Klartexteingabe",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          },
+          "value": "Sichtbar?"
+        }
+      ],
+      "expected": [
+        {
+          "type": "masked",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "57e63edad4fec08d",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-006",
+      "riskId": "R-01",
+      "path": "/home",
+      "title": "Anmeldung nur mit Leerzeichen als Benutzername wird abgewiesen",
+      "condition": "Ungültige Klasse: Das Pflichtfeld Benutzername enthält nur Leerzeichen, das Passwort ist gefüllt.",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "click",
+          "target": {
+            "role": "button",
+            "name": "Anmeldung",
+            "desc": "Anmeldung"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginUsername\"]",
+            "desc": "Benutzername / E-Mail-Adresse"
+          },
+          "value": "   "
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"loginPassword\"]",
+            "desc": "Passwort"
+          },
+          "value": "Test-Passwort-123"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[id=\"loginSubmit\"]",
+            "desc": "Anmelden"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"loginUsername\"]",
+            "desc": "Benutzername / E-Mail-Adresse"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Anmeldung“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "10adf7d5a9a68766",
+        "at": "2026-12-27T16:41:53.841Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-007",
+      "path": "/home",
+      "title": "Seite /home hat keine schweren Barrieren",
+      "condition": "WCAG 2.1 A und AA, automatisch prüfbarer Teil",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "a11y"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-02",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "cf8dab3a15f602df",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-008",
+      "riskId": "R-03",
+      "path": "/home",
+      "title": "Spielangebote sind ohne Anmeldung sichtbar",
+      "condition": "Nicht angemeldeter Anwender öffnet die Startseite. Laut Anforderung wird die Anmeldung erst beim Checkout verlangt.",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "text",
+          "value": "JETZT SPIELEN"
+        },
+        {
+          "type": "text",
+          "value": "QUICKTIPP"
+        }
+      ],
+      "source": "KI",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "ce1256f4528fdf0d",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-009",
+      "riskId": "R-05",
+      "path": "/home",
+      "title": "Quicktipp-Angebote nennen den Preis inklusive Gebühren",
+      "condition": "Die Startseite zeigt zu den Quicktipps einen Preis mit Gebührenhinweis. Die Beträge vergleicht ein Mensch mit dem gültigen Tarif.",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "7er QUICKTIPP"
+        },
+        {
+          "type": "text",
+          "value": "11er QUICKTIPP"
+        },
+        {
+          "type": "text",
+          "value": "inkl. Gebühren"
+        }
+      ],
+      "source": "KI",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "bac427600a11bd89",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-010",
+      "riskId": "R-06",
+      "path": "/home",
+      "title": "Gewinnprüfung mit Buchstaben statt Spielauftragsnummer wird abgewiesen",
+      "condition": "Ungültige Klasse: Die Spielauftragsnummer besteht nur aus Buchstaben. Annahme: Das Format schließt reine Buchstabenfolgen aus.",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          },
+          "value": "abcdef"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Spielauftragsnummer“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "0e9accffbdf08c01",
+        "at": "2026-12-27T16:41:54.375Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-011",
+      "riskId": "R-06",
+      "path": "/home",
+      "title": "Gewinnprüfung ohne Spielauftragsnummer wird abgewiesen",
+      "condition": "Ungültige Klasse: Das Feld Spielauftragsnummer ist leer. Ohne Nummer ist keine Auskunft möglich.",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          },
+          "value": ""
+        },
+        {
+          "type": "enter",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"spielauftragsnummer\"]",
+            "desc": "Spielauftragsnummer"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Spielauftragsnummer“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "02a4bd3497d79819",
+        "at": "2026-12-27T16:41:54.940Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-012",
+      "riskId": "R-07",
+      "path": "/home",
+      "title": "Shop-Suche nimmt eine gültige Postleitzahl an",
+      "condition": "Gültige Klasse: fünfstellige Postleitzahl aus Brandenburg (14467 Potsdam).",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"lottoShop\"]",
+            "desc": "PLZ / Ort"
+          },
+          "value": "14467"
+        },
+        {
+          "type": "click",
+          "target": {
+            "role": "button",
+            "name": "Finden Sie den Lotto-Shop in Ihrer Nähe",
+            "desc": "Finden Sie den Lotto-Shop in Ihrer Nähe"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Finden Sie den Lotto-Shop in Ihrer Nähe“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "ecb37894e498f2ee",
+        "at": "2026-12-27T16:41:55.424Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-013",
+      "riskId": "R-07",
+      "path": "/home",
+      "title": "Shop-Suche mit reinen Sonderzeichen wird abgewiesen",
+      "condition": "Ungültige Klasse: Die Eingabe ist weder Postleitzahl noch Ort.",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[id=\"lottoShop\"]",
+            "desc": "PLZ / Ort"
+          },
+          "value": "###"
+        },
+        {
+          "type": "click",
+          "target": {
+            "role": "button",
+            "name": "Finden Sie den Lotto-Shop in Ihrer Nähe",
+            "desc": "Finden Sie den Lotto-Shop in Ihrer Nähe"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[id=\"lottoShop\"]",
+            "desc": "PLZ / Ort"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Finden Sie den Lotto-Shop in Ihrer Nähe“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "52cf7f3365840a07",
+        "at": "2026-12-27T16:41:55.890Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-014",
+      "path": "/home",
+      "title": "Interne Links auf /home funktionieren",
+      "condition": "25 noch nicht geprüfte interne Links, Antwort ohne Fehlercode",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "linksOk",
+          "urls": [
+            "https://www.lotto-brandenburg.de/registration",
+            "https://www.lotto-brandenburg.de/newsroom",
+            "https://www.lotto-brandenburg.de/lotto-foerdert",
+            "https://www.lotto-brandenburg.de/kontakt",
+            "https://www.lotto-brandenburg.de/home",
+            "https://www.lotto-brandenburg.de/lotto",
+            "https://www.lotto-brandenburg.de/lotto/systemschein",
+            "https://www.lotto-brandenburg.de/lotto/zahlen-quoten",
+            "https://www.lotto-brandenburg.de/lotto/gewinncheck",
+            "https://www.lotto-brandenburg.de/lotto/gewinnchancen",
+            "https://www.lotto-brandenburg.de/lotto/preis",
+            "https://www.lotto-brandenburg.de/lotto/spielinformationen-normalspiel",
+            "https://www.lotto-brandenburg.de/lotto/statistik",
+            "https://www.lotto-brandenburg.de/lotto/",
+            "https://www.lotto-brandenburg.de/eurojackpot",
+            "https://www.lotto-brandenburg.de/eurojackpot/zahlen-quoten",
+            "https://www.lotto-brandenburg.de/eurojackpot/gewinncheck",
+            "https://www.lotto-brandenburg.de/eurojackpot/gewinnchancen",
+            "https://www.lotto-brandenburg.de/eurojackpot/preise",
+            "https://www.lotto-brandenburg.de/eurojackpot/spielinformationen",
+            "https://www.lotto-brandenburg.de/eurojackpot/statistik",
+            "https://www.lotto-brandenburg.de/eurojackpot/spielinformationen-eurojackpot-system",
+            "https://www.lotto-brandenburg.de/eurojackpot/",
+            "https://www.lotto-brandenburg.de/gluecksspirale",
+            "https://www.lotto-brandenburg.de/gluecksspirale/jahreslos"
+          ]
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-08",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "9aa47985bf7a72e9",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-015",
+      "path": "/home",
+      "title": "Seite /home passt auf ein Smartphone",
+      "condition": "Breite 375 Pixel ohne seitliches Scrollen",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "viewport",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noSideScroll"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-09",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "1b394903cb80c2f7",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-016",
+      "riskId": "R-10",
+      "path": "/home",
+      "title": "Jackpot und Gewinnzahlen werden auf der Startseite angezeigt",
+      "condition": "Jackpot, aktuelle Gewinnzahlen und die Auswahl weiterer Ziehungen sind vorhanden. Die Aktualität der Werte prüft ein Mensch.",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "text",
+          "value": "JACKPOT"
+        },
+        {
+          "type": "text",
+          "value": "Aktuelle Gewinnzahlen"
+        },
+        {
+          "type": "visible",
+          "target": {
+            "css": "[id=\"lottoDraws\"]",
+            "desc": "Weitere Ziehungen"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "925bf7d014805d15",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-017",
+      "path": "/home",
+      "title": "Seite /home wird fehlerfrei geladen",
+      "condition": "Antwort ohne Fehlercode, Seitentitel und Inhalt vorhanden",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "hasContent"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-11",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "7812275deef2d9ab",
+        "at": "2026-12-27T16:41:44.456Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-018",
+      "path": "/home",
+      "title": "Unbekannte Adresse liefert eine Fehlerseite",
+      "condition": "Nicht vorhandene Seite antwortet mit 404",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/qa-cockpit-gibt-es-nicht"
+        }
+      ],
+      "expected": [
+        {
+          "type": "status",
+          "code": 404
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-11",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "af291abd9529f169",
+        "at": "2026-12-27T16:41:44.457Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    },
+    {
+      "id": "TC-019",
+      "path": "/home",
+      "title": "Seite /home löst keinen Skriptfehler aus",
+      "condition": "Laden ohne unbehandelten JavaScript-Fehler",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/home"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noJsErrors"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-12",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "139cf231ae439074",
+        "at": "2026-12-27T16:41:44.457Z"
+      },
+      "last": {
+        "runId": "L-002",
+        "status": "fehlgeschlagen",
+        "at": "2026-12-27T16:49:21.428Z"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "L-001",
+      "kind": "Alle freigegebenen",
+      "startedAt": "2026-12-27T16:42:08.424Z",
+      "status": "fertig",
+      "headed": true,
+      "caseIds": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-016",
+        "TC-017",
+        "TC-018",
+        "TC-019"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 13722,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-0-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-002": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 13980,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+          "failedIndex": 2,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-002-0-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-003": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 12952,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    14 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+          "failedIndex": 2,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-003-0-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-004": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 13253,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+          "failedIndex": 3,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-004-0-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-005": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 4958,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-005-0-2.jpg"
+        },
+        "TC-006": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 6816,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-006-0-5.jpg"
+        },
+        "TC-007": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 5496,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": "Error: Diese Barrieren wurden gefunden\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 7\n\n- Array []\n+ Array [\n+   \"aria-required-children: Certain ARIA roles must contain particular children (1×, z. B. .-inline.unsorted-list[role=\\\"tablist\\\"])\",\n+   \"aria-required-parent: Certain ARIA roles must be contained by particular parents (5×, z. B. button[aria-controls=\\\"tab-lotto-6aus49\\\"])\",\n+   \"label-content-name-mismatch: Elements must have their visible text as part of their accessible name (31×, z. B. button[data-product=\\\"lotto-6aus49\\\"])\",\n+   \"listitem: <li> elements must be contained in a <ul> or <ol> (5×, z. B. .-inline.unsorted-list[role=\\\"tablist\\\"] > .list-item:nth-child(1))\",\n+   \"nested-interactive: Interactive controls must not be nested (1×, z. B. button[data-product=\\\"eurojackpot\\\"])\",\n+ ]",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-007-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-008": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 12312,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('JETZT SPIELEN').first()\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n  - Expect \"toBeVisible\" getByText('JETZT SPIELEN').first() with timeout 8000ms\n  - waiting for getByText('JETZT SPIELEN').first()\n    18 × locator resolved to <span class=\"button--label\">Jetzt Spielen</span>\n       - unexpected value \"hidden\"\n",
+          "failedIndex": 2,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-008-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-009": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 12410,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('inkl. Gebühren').first()\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n  - Expect \"toBeVisible\" getByText('inkl. Gebühren').first() with timeout 8000ms\n  - waiting for getByText('inkl. Gebühren').first()\n    18 × locator resolved to <p class=\"text text--small feetext\">inkl. Gebühren</p>\n       - unexpected value \"hidden\"\n",
+          "failedIndex": 3,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-009-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-010": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 6489,
+          "url": "https://www.lotto-brandenburg.de/service/gewinncheck#ergebnis",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-010-0-3.jpg"
+        },
+        "TC-011": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 5732,
+          "url": "https://www.lotto-brandenburg.de/service/gewinncheck#ergebnis",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-011-0-3.jpg"
+        },
+        "TC-012": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 6829,
+          "url": "https://www.lotto-brandenburg.de/service/shopfinder#!/s?q=14467",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-012-0-3.jpg"
+        },
+        "TC-013": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 7149,
+          "url": "https://www.lotto-brandenburg.de/service/shopfinder#!/s?q=###",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-013-0-3.jpg"
+        },
+        "TC-014": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 12933,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-014-0-1.jpg"
+        },
+        "TC-015": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 3755,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-015-0-2.jpg"
+        },
+        "TC-016": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 12534,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('JACKPOT').first()\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n  - Expect \"toBeVisible\" getByText('JACKPOT').first() with timeout 8000ms\n  - waiting for getByText('JACKPOT').first()\n    18 × locator resolved to <span class=\"headline\">Eurojackpot</span>\n       - unexpected value \"hidden\"\n",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-016-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-017": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 4315,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-017-0-2.jpg"
+        },
+        "TC-018": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 3708,
+          "url": "https://www.lotto-brandenburg.de/404",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": "Error: Unerwarteter Antwortstatus\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 404\nReceived: 200",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-018-1-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-019": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 4017,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-019-0-1.jpg"
+        }
+      },
+      "images": {
+        "TC-001": [
+          "TC-001-0-0.jpg"
+        ],
+        "TC-002": [
+          "TC-002-0-0.jpg",
+          "TC-002-0-1.jpg"
+        ],
+        "TC-003": [
+          "TC-003-0-0.jpg",
+          "TC-003-0-1.jpg"
+        ],
+        "TC-004": [
+          "TC-004-0-0.jpg",
+          "TC-004-0-1.jpg",
+          "TC-004-0-2.jpg"
+        ],
+        "TC-005": [
+          "TC-005-0-0.jpg",
+          "TC-005-0-1.jpg",
+          "TC-005-0-2.jpg"
+        ],
+        "TC-006": [
+          "TC-006-0-0.jpg",
+          "TC-006-0-1.jpg",
+          "TC-006-0-2.jpg",
+          "TC-006-0-3.jpg",
+          "TC-006-0-4.jpg",
+          "TC-006-0-5.jpg"
+        ],
+        "TC-007": [
+          "TC-007-0-0.jpg",
+          "TC-007-1-0.jpg"
+        ],
+        "TC-008": [
+          "TC-008-0-0.jpg",
+          "TC-008-0-1.jpg",
+          "TC-008-1-0.jpg",
+          "TC-008-1-1.jpg"
+        ],
+        "TC-009": [
+          "TC-009-0-0.jpg",
+          "TC-009-0-1.jpg",
+          "TC-009-0-2.jpg",
+          "TC-009-1-0.jpg",
+          "TC-009-1-1.jpg",
+          "TC-009-1-2.jpg"
+        ],
+        "TC-010": [
+          "TC-010-0-0.jpg",
+          "TC-010-0-1.jpg",
+          "TC-010-0-2.jpg",
+          "TC-010-0-3.jpg"
+        ],
+        "TC-011": [
+          "TC-011-0-0.jpg",
+          "TC-011-0-1.jpg",
+          "TC-011-0-2.jpg",
+          "TC-011-0-3.jpg"
+        ],
+        "TC-012": [
+          "TC-012-0-0.jpg",
+          "TC-012-0-1.jpg",
+          "TC-012-0-2.jpg",
+          "TC-012-0-3.jpg"
+        ],
+        "TC-013": [
+          "TC-013-0-0.jpg",
+          "TC-013-0-1.jpg",
+          "TC-013-0-2.jpg",
+          "TC-013-0-3.jpg"
+        ],
+        "TC-014": [
+          "TC-014-0-0.jpg",
+          "TC-014-0-1.jpg"
+        ],
+        "TC-015": [
+          "TC-015-0-0.jpg",
+          "TC-015-0-1.jpg",
+          "TC-015-0-2.jpg"
+        ],
+        "TC-016": [
+          "TC-016-0-0.jpg",
+          "TC-016-1-0.jpg"
+        ],
+        "TC-017": [
+          "TC-017-0-0.jpg",
+          "TC-017-0-1.jpg",
+          "TC-017-0-2.jpg"
+        ],
+        "TC-018": [
+          "TC-018-0-0.jpg",
+          "TC-018-1-0.jpg"
+        ],
+        "TC-019": [
+          "TC-019-0-0.jpg",
+          "TC-019-0-1.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:46:23.167Z"
+    },
+    {
+      "id": "L-002",
+      "kind": "Alle freigegebenen",
+      "startedAt": "2026-12-27T16:49:21.428Z",
+      "status": "fertig",
+      "headed": false,
+      "caseIds": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-016",
+        "TC-017",
+        "TC-018",
+        "TC-019"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 3374,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-002": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2668,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-002-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-003": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 10836,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+          "failedIndex": 2,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-003-0-fehler.jpg",
+          "suspect": "Produktfehler"
+        },
+        "TC-004": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 3257,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-004-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-005": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1526,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d22eeb35889c/CsDCpZLz-fnDlbN3Oy_wqstQ63hi1Xs71JdfPiGfdVmp63sDEBIUhSi_qyTqlPYmrHh-ucn9sC79ZRkKqzB4l8LUDbxGnOaeU6GuV56jspDLl2zMNfWZyWmCOkazbByeHA"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d22eeb35889c/CsDCpZLz-fnDlbN3Oy_wqstQ63hi1Xs71JdfPiGfdVmp63sDEBIUhSi_qyTqlPYmrHh-ucn9sC79ZRkKqzB4l8LUDbxGnOaeU6GuV56jspDLl2zMNfWZyWmCOkazbByeHA"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d22eeb35889c/CsDCpZLz-fnDlbN3Oy_wqstQ63hi1Xs71JdfPiGfdVmp63sDEBIUhSi_qyTqlPYmrHh-ucn9sC79ZRkKqzB4l8LUDbxGnOaeU6GuV56jspDLl2zMNfWZyWmCOkazbByeHA"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-005-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-006": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2473,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-006-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-007": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1542,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d2649a8ee516/Ch0_FOLHcynslGxWjLL78SUJV84i2ahAErshKbw9uvMnC0t3Ai8jvja3-kqSNcd1MSocXoZl8-C2tCwhy96dlqyx6v-_jMjegEzAf5dfvbhY5r5o0swFFcdho19eEaxeBA"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d2649a8ee516/Ch0_FOLHcynslGxWjLL78SUJV84i2ahAErshKbw9uvMnC0t3Ai8jvja3-kqSNcd1MSocXoZl8-C2tCwhy96dlqyx6v-_jMjegEzAf5dfvbhY5r5o0swFFcdho19eEaxeBA"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d2649a8ee516/Ch0_FOLHcynslGxWjLL78SUJV84i2ahAErshKbw9uvMnC0t3Ai8jvja3-kqSNcd1MSocXoZl8-C2tCwhy96dlqyx6v-_jMjegEzAf5dfvbhY5r5o0swFFcdho19eEaxeBA"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-007-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-008": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1497,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d28189fa1550/ClQyDRWv_9ENwVAJzpRxPiRitSKENlC5IO3RXMoNUGkQKEBSZcvUPT2XIMORFhs_1yK9Lvu-8BCfCBXYqyXzEYKauoEFZAQRF2yD-uqHaDAHIXhGnQfljugJjRZux6yvGQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d28189fa1550/ClQyDRWv_9ENwVAJzpRxPiRitSKENlC5IO3RXMoNUGkQKEBSZcvUPT2XIMORFhs_1yK9Lvu-8BCfCBXYqyXzEYKauoEFZAQRF2yD-uqHaDAHIXhGnQfljugJjRZux6yvGQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d28189fa1550/ClQyDRWv_9ENwVAJzpRxPiRitSKENlC5IO3RXMoNUGkQKEBSZcvUPT2XIMORFhs_1yK9Lvu-8BCfCBXYqyXzEYKauoEFZAQRF2yD-uqHaDAHIXhGnQfljugJjRZux6yvGQ"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-008-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-009": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1608,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d29e89c2e52d/Clq0d6BhCkNW8AAX25qnlmQPo-oAgeB-k1-JqOb6qV3GFaRq5zlDb9-1fWTr3vOo0UjX_Fs059DaVhfBVcwIesnDPa8tP_je5c3X6FtBZSCmn8gzV73VaY4LP_JKIwjhNQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d29e89c2e52d/Clq0d6BhCkNW8AAX25qnlmQPo-oAgeB-k1-JqOb6qV3GFaRq5zlDb9-1fWTr3vOo0UjX_Fs059DaVhfBVcwIesnDPa8tP_je5c3X6FtBZSCmn8gzV73VaY4LP_JKIwjhNQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d29e89c2e52d/Clq0d6BhCkNW8AAX25qnlmQPo-oAgeB-k1-JqOb6qV3GFaRq5zlDb9-1fWTr3vOo0UjX_Fs059DaVhfBVcwIesnDPa8tP_je5c3X6FtBZSCmn8gzV73VaY4LP_JKIwjhNQ"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-009-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-010": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2831,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-010-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-011": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2756,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-011-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-012": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2717,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-012-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-013": {
+          "status": "fehlgeschlagen",
+          "attempts": 1,
+          "durationMs": 2947,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-013-0-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-014": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1509,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3259a8ef6dc/CjSXEr5mHBXm9cyTuYg2s4CW3SjSm5S_-E-bRr9cIPXY_MXtXZvEy2y0HwtFDJly2_FEr3dc4MctAsIWpj21pJQCIwUpczXqM7jP_fdfU2SD4YX7OsmqWcQKo4cXp81h1w"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3259a8ef6dc/CjSXEr5mHBXm9cyTuYg2s4CW3SjSm5S_-E-bRr9cIPXY_MXtXZvEy2y0HwtFDJly2_FEr3dc4MctAsIWpj21pJQCIwUpczXqM7jP_fdfU2SD4YX7OsmqWcQKo4cXp81h1w"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3259a8ef6dc/CjSXEr5mHBXm9cyTuYg2s4CW3SjSm5S_-E-bRr9cIPXY_MXtXZvEy2y0HwtFDJly2_FEr3dc4MctAsIWpj21pJQCIwUpczXqM7jP_fdfU2SD4YX7OsmqWcQKo4cXp81h1w"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-014-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-015": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1566,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d342f8864c5a/Cm5DODuQbH7682R41yyO1kCYdwKJXvfwES_6HQDwRbWpVj9OxhGiK5HZSv4BUTgw0PzUuJV6x0QdQtzxeqIu0693A0eyntPgZD2E7mDWdfMJEDZuKxiyGOrRTlXSvR5nsw"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d342f8864c5a/Cm5DODuQbH7682R41yyO1kCYdwKJXvfwES_6HQDwRbWpVj9OxhGiK5HZSv4BUTgw0PzUuJV6x0QdQtzxeqIu0693A0eyntPgZD2E7mDWdfMJEDZuKxiyGOrRTlXSvR5nsw"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d342f8864c5a/Cm5DODuQbH7682R41yyO1kCYdwKJXvfwES_6HQDwRbWpVj9OxhGiK5HZSv4BUTgw0PzUuJV6x0QdQtzxeqIu0693A0eyntPgZD2E7mDWdfMJEDZuKxiyGOrRTlXSvR5nsw"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-015-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-016": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1490,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d35f8c23c760/Cu0dAszRC0JG6ToVrhJPwQb40EJQnbv7H_j9zsacIfWxeiNziZCLYLAWLP0WPhlJbHhwPL1h_AFQE0bn_mQ2ow3pKAPjcLUItnd-b2ajqp5sHpLSQTkKES0pyeZQKnK8CQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d35f8c23c760/Cu0dAszRC0JG6ToVrhJPwQb40EJQnbv7H_j9zsacIfWxeiNziZCLYLAWLP0WPhlJbHhwPL1h_AFQE0bn_mQ2ow3pKAPjcLUItnd-b2ajqp5sHpLSQTkKES0pyeZQKnK8CQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d35f8c23c760/Cu0dAszRC0JG6ToVrhJPwQb40EJQnbv7H_j9zsacIfWxeiNziZCLYLAWLP0WPhlJbHhwPL1h_AFQE0bn_mQ2ow3pKAPjcLUItnd-b2ajqp5sHpLSQTkKES0pyeZQKnK8CQ"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-016-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-017": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1519,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d37c2cc6f8e1/CrBzphxAiy1Ww-9jZwdzOx-UthAQB5qvsyCQm-3sKj0J_PxYl7oay5l-1cRFEXVk-LZOv8UBIByyWSB6VVwut0uUPHqC0kjeQgAGRyZ1yi57v4llNDp5UVi9od-V7LFZNw"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d37c2cc6f8e1/CrBzphxAiy1Ww-9jZwdzOx-UthAQB5qvsyCQm-3sKj0J_PxYl7oay5l-1cRFEXVk-LZOv8UBIByyWSB6VVwut0uUPHqC0kjeQgAGRyZ1yi57v4llNDp5UVi9od-V7LFZNw"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d37c2cc6f8e1/CrBzphxAiy1Ww-9jZwdzOx-UthAQB5qvsyCQm-3sKj0J_PxYl7oay5l-1cRFEXVk-LZOv8UBIByyWSB6VVwut0uUPHqC0kjeQgAGRyZ1yi57v4llNDp5UVi9od-V7LFZNw"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-017-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-018": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1521,
+          "url": "https://www.lotto-brandenburg.de/qa-cockpit-gibt-es-nicht",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3991ff75c50/Ch_ziAWx5H_TeLxqXh-EIFCB-uLl_hB7FHO_Mt1oflKSZ9KSPHLUTauPL4YbuS1Ticxbv5EupWSDabi4U1KJUxdmgXSvwtxeUZ8bRC8j7J0syM5l7iDEIKFyIRflJU-gEQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3991ff75c50/Ch_ziAWx5H_TeLxqXh-EIFCB-uLl_hB7FHO_Mt1oflKSZ9KSPHLUTauPL4YbuS1Ticxbv5EupWSDabi4U1KJUxdmgXSvwtxeUZ8bRC8j7J0syM5l7iDEIKFyIRflJU-gEQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3991ff75c50/Ch_ziAWx5H_TeLxqXh-EIFCB-uLl_hB7FHO_Mt1oflKSZ9KSPHLUTauPL4YbuS1Ticxbv5EupWSDabi4U1KJUxdmgXSvwtxeUZ8bRC8j7J0syM5l7iDEIKFyIRflJU-gEQ"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-018-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        },
+        "TC-019": {
+          "status": "fehlgeschlagen",
+          "attempts": 2,
+          "durationMs": 1516,
+          "url": "https://www.lotto-brandenburg.de/home",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3b5ccfee567/CuEIXfRnsqskhvcBq8jFjstlCEfmi17Iuq8ZG5V6hBkS3X0uLdQDJ8YKh6F1NQ62cFbC0ZWJBW2ZJb_5aA8mB2vAaqs-5o4HF4jBtxjQYckfeaZW3U2pNiwD3RiYJCIaRQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3b5ccfee567/CuEIXfRnsqskhvcBq8jFjstlCEfmi17Iuq8ZG5V6hBkS3X0uLdQDJ8YKh6F1NQ62cFbC0ZWJBW2ZJb_5aA8mB2vAaqs-5o4HF4jBtxjQYckfeaZW3U2pNiwD3RiYJCIaRQ"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://www.lotto-brandenburg.de/cdn-cgi/challenge-platform/h/g/fo/20022451:1798387812:vBbiBkM3noKI9-7lFjhsBBZIzYV3iXlYDXRlVDKk_RM/a709d3b5ccfee567/CuEIXfRnsqskhvcBq8jFjstlCEfmi17Iuq8ZG5V6hBkS3X0uLdQDJ8YKh6F1NQ62cFbC0ZWJBW2ZJb_5aA8mB2vAaqs-5o4HF4jBtxjQYckfeaZW3U2pNiwD3RiYJCIaRQ"
+            }
+          ],
+          "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+          "failedIndex": 0,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-019-1-fehler.jpg",
+          "suspect": "Umgebungsproblem"
+        }
+      },
+      "images": {
+        "TC-003": [
+          "TC-003-0-0.jpg",
+          "TC-003-0-1.jpg"
+        ],
+        "TC-015": [
+          "TC-015-0-0.jpg",
+          "TC-015-1-0.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:50:57.610Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-001",
+      "caseId": "TC-001",
+      "title": "Anmeldung ohne Eingaben wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-001-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-002",
+      "caseId": "TC-002",
+      "title": "Anmeldung ohne Benutzername wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-002-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-003",
+      "caseId": "TC-003",
+      "title": "Anmeldung ohne Passwort wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[id=\"loginSubmit\"]')\n    - locator resolved to <button type=\"submit\" tabindex=\"-1\" class=\"button\" id=\"loginSubmit\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n",
+      "image": "TC-003-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Produktfehler",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 2
+    },
+    {
+      "id": "F-004",
+      "caseId": "TC-004",
+      "title": "Anmeldung mit unbekanntem Konto wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-004-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-005",
+      "caseId": "TC-007",
+      "title": "Seite /home hat keine schweren Barrieren",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-007-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-006",
+      "caseId": "TC-008",
+      "title": "Spielangebote sind ohne Anmeldung sichtbar",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-008-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-007",
+      "caseId": "TC-009",
+      "title": "Quicktipp-Angebote nennen den Preis inklusive Gebühren",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-009-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-008",
+      "caseId": "TC-016",
+      "title": "Jackpot und Gewinnzahlen werden auf der Startseite angezeigt",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-016-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-009",
+      "caseId": "TC-018",
+      "title": "Unbekannte Adresse liefert eine Fehlerseite",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-001",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-018-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/qa-cockpit-gibt-es-nicht",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-010",
+      "caseId": "TC-005",
+      "title": "Passwort ist bei der Eingabe verdeckt",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-005-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-011",
+      "caseId": "TC-006",
+      "title": "Anmeldung nur mit Leerzeichen als Benutzername wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-006-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-012",
+      "caseId": "TC-010",
+      "title": "Gewinnprüfung mit Buchstaben statt Spielauftragsnummer wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-010-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-013",
+      "caseId": "TC-011",
+      "title": "Gewinnprüfung ohne Spielauftragsnummer wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "hoch",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-011-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-014",
+      "caseId": "TC-012",
+      "title": "Shop-Suche nimmt eine gültige Postleitzahl an",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-012-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-015",
+      "caseId": "TC-013",
+      "title": "Shop-Suche mit reinen Sonderzeichen wird abgewiesen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-013-0-fehler.jpg",
+      "attempt": 1,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-016",
+      "caseId": "TC-014",
+      "title": "Interne Links auf /home funktionieren",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-014-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-017",
+      "caseId": "TC-015",
+      "title": "Seite /home passt auf ein Smartphone",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-015-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 1
+    },
+    {
+      "id": "F-018",
+      "caseId": "TC-017",
+      "title": "Seite /home wird fehlerfrei geladen",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "mittel",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-017-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    },
+    {
+      "id": "F-019",
+      "caseId": "TC-019",
+      "title": "Seite /home löst keinen Skriptfehler aus",
+      "status": "gefunden",
+      "cause": null,
+      "severity": "niedrig",
+      "firstRun": "L-002",
+      "note": "",
+      "retestPassed": false,
+      "lastRun": "L-002",
+      "error": "Error: Die Website blockiert automatisierte Zugriffe (Status 429).",
+      "image": "TC-019-1-fehler.jpg",
+      "attempt": 2,
+      "suspect": "Umgebungsproblem",
+      "repair": null,
+      "flaky": false,
+      "url": "https://www.lotto-brandenburg.de/home",
+      "failedIndex": 0
+    }
+  ],
+  "ai": {
+    "calls": 2,
+    "input": 6666,
+    "output": 3597,
+    "notes": [],
+    "by": {
+      "management": {
+        "calls": 1,
+        "input": 2535,
+        "output": 859
+      },
+      "design": {
+        "calls": 1,
+        "input": 4131,
+        "output": 2738
+      }
+    }
+  },
+  "trials": {},
+  "tasks": [],
+  "agentConfig": {
+    "management": {
+      "limits": {
+        "maxRisks": 5
+      },
+      "model": null,
+      "effort": "medium",
+      "skills": [
+        "formulare",
+        "grenzwertanalyse",
+        "risikobewertung"
+      ]
+    },
+    "design": {
+      "limits": {
+        "maxCases": 10
+      },
+      "model": null,
+      "effort": "medium",
+      "skills": [
+        "formulare",
+        "grenzwertanalyse",
+        "risikobewertung"
+      ]
+    }
+  }
+}

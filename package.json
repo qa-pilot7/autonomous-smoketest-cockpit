@@ -1,0 +1,30 @@
+{
+  "name": "qa-cockpit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lokales QA-Cockpit: drei Agenten testen beliebige Websites unter menschlicher Kontrolle.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node start.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "test:unit": "node --test tests/unit.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "allure": "3.34.1",
+    "allure-js-commons": "3.16.0",
+    "allure-playwright": "3.16.0",
+    "express": "5.3.0",
+    "robots-parser": "3.1.2",
+    "tree-kill": "1.2.2",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "playwright-core": "1.63.0"
+  }
+}

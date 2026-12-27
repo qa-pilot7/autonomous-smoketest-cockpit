@@ -1,0 +1,12 @@
+{
+  "id": "design",
+  "name": "Testfallerstellung",
+  "order": 2,
+  "may": "Testfälle aus Erkundung und Risiken ableiten.",
+  "never": "Auf die Website zugreifen, die Einstufung bestimmen, riskante Testfälle freigeben.",
+  "todo": { "tab": "testfaelle", "label": "Testfälle entscheiden" },
+  "capabilities": ["ai.suggest"],
+  "ai": { "effort": "medium", "hint": "Gilt für die Planfreigabe." },
+  "limits": { "maxCases": { "label": "Höchstens zusätzliche Testfälle der KI", "default": 10, "min": 1, "max": 20 } },
+  "skills": ["grenzwertanalyse"]
+}

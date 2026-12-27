@@ -1,0 +1,22 @@
+{
+  "management": {
+    "limits": {
+      "maxRisks": 5
+    },
+    "model": null,
+    "effort": "medium",
+    "skills": []
+  },
+  "design": {
+    "limits": {
+      "maxCases": 10
+    },
+    "model": null,
+    "effort": "medium",
+    "skills": [
+      "formulare",
+      "grenzwertanalyse",
+      "risikobewertung"
+    ]
+  }
+}

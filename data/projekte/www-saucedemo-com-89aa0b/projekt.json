@@ -1,0 +1,2109 @@
+{
+  "id": "www-saucedemo-com-89aa0b",
+  "name": "www.saucedemo.com",
+  "baseUrl": "https://www.saucedemo.com/",
+  "allowedHosts": [
+    "www.saucedemo.com"
+  ],
+  "maxPages": 3,
+  "rejectCookieBanner": true,
+  "useAi": true,
+  "requirements": "Login Funktion",
+  "createdAt": "2026-12-27T16:18:14.979Z",
+  "phase": "testfaelle",
+  "notice": null,
+  "exploration": {
+    "pages": [
+      {
+        "id": "S1",
+        "url": "https://www.saucedemo.com/",
+        "path": "/",
+        "status": 200,
+        "loadMs": 599,
+        "errors": [],
+        "blockedWrites": 2,
+        "blockedByBotProtection": false,
+        "linkCount": 0,
+        "safeLinks": [],
+        "title": "Swag Labs",
+        "lang": "en",
+        "headings": [],
+        "text": "Swag Labs Accepted usernames are: standard_user locked_out_user problem_user performance_glitch_user error_user visual_user Password for all users: secret_sauce",
+        "forms": [
+          {
+            "method": "get",
+            "hasAction": false,
+            "role": ""
+          }
+        ],
+        "elements": [
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "text",
+            "label": "Username",
+            "text": "",
+            "placeholder": "Username",
+            "id": "user-name",
+            "name": "user-name",
+            "testAttr": "data-test",
+            "testId": "username",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e1",
+            "target": {
+              "css": "[data-test=\"username\"]",
+              "desc": "Username"
+            }
+          },
+          {
+            "kind": "field",
+            "tag": "input",
+            "type": "password",
+            "label": "Password",
+            "text": "",
+            "placeholder": "Password",
+            "id": "password",
+            "name": "password",
+            "testAttr": "data-test",
+            "testId": "password",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e2",
+            "target": {
+              "css": "[data-test=\"password\"]",
+              "desc": "Password"
+            }
+          },
+          {
+            "kind": "button",
+            "tag": "input",
+            "type": "submit",
+            "label": "",
+            "text": "Login",
+            "placeholder": "",
+            "id": "login-button",
+            "name": "login-button",
+            "testAttr": "data-test",
+            "testId": "login-button",
+            "required": false,
+            "nativeRequired": false,
+            "min": "",
+            "max": "",
+            "step": "",
+            "disabled": false,
+            "readOnly": false,
+            "form": 0,
+            "ref": "S1e3",
+            "target": {
+              "css": "[data-test=\"login-button\"]",
+              "desc": "Login"
+            }
+          }
+        ]
+      }
+    ],
+    "skipped": {
+      "robots": 0,
+      "sideEffect": 0,
+      "foreign": 0,
+      "limit": 0
+    },
+    "robots": true,
+    "robotsForbidsStart": false,
+    "at": "2026-12-27T16:18:24.139Z"
+  },
+  "plan": {
+    "basis": "Login Funktion",
+    "scope": [
+      "/"
+    ],
+    "notInScope": [
+      "Bereiche hinter einer Anmeldung, ausgenommen die Anmeldung selbst",
+      "Last-, Performance- und Sicherheitstests",
+      "Andere Browser als Chromium, echte Mobilgeräte"
+    ],
+    "approach": "Risikobasierter Systemtest von außen (Black Box). Tests zu hohen Risiken laufen zuerst.",
+    "entry": [
+      "Die Website ist erreichbar und blockiert automatisierte Zugriffe nicht.",
+      "Der Testplan ist freigegeben."
+    ],
+    "exit": [
+      "Alle freigegebenen Testfälle zu hohen Risiken sind ausgeführt.",
+      "Zu hohen Risiken ist keine Abweichung offen oder nicht eingeordnet."
+    ],
+    "approvedAt": "2026-12-27T16:18:45.115Z"
+  },
+  "risks": [
+    {
+      "key": "login",
+      "title": "Anmeldung lässt falsche Personen hinein oder sperrt richtige aus",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Anmeldeformular auf / gefunden.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-01"
+    },
+    {
+      "key": "barrierefrei",
+      "title": "Menschen mit Einschränkungen können die Website nicht bedienen",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Auf Websites häufig und teils gesetzlich geregelt.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-02"
+    },
+    {
+      "key": "ki1",
+      "title": "Geschützte Seiten sind ohne Anmeldung per Direktaufruf erreichbar",
+      "likelihood": 2,
+      "impact": 3,
+      "why": "Der Login schützt nur, wenn auch der direkte Aufruf einer URL hinter der Anmeldung abgewiesen wird. Test: Nach dem Login die Ziel-URL notieren und in einer neuen Sitzung ohne Anmeldung aufrufen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-03"
+    },
+    {
+      "key": "ki3",
+      "title": "Anmeldung dauert für einzelne Benutzer zu lange",
+      "likelihood": 3,
+      "impact": 2,
+      "why": "Der Benutzername performance_glitch_user deutet auf Verzögerungen hin. Test: Zeit vom Klick auf Login bis zur Folgeseite messen und mit standard_user vergleichen. Den Grenzwert muss das Team festlegen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-04"
+    },
+    {
+      "key": "ki4",
+      "title": "Darstellung oder Verhalten weicht je nach angemeldetem Benutzer ab",
+      "likelihood": 3,
+      "impact": 2,
+      "why": "Die Namen problem_user, error_user und visual_user lassen benutzerabhängige Fehler vermuten. Test: Mit jedem Benutzer anmelden und die Folgeseite mit der von standard_user vergleichen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-05"
+    },
+    {
+      "key": "links",
+      "title": "Interne Links führen ins Leere",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "0 Links auf den erkundeten Seiten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-06"
+    },
+    {
+      "key": "mobil",
+      "title": "Die Website ist auf dem Smartphone schlecht bedienbar",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Ein großer Teil der Zugriffe kommt vom Smartphone.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-07"
+    },
+    {
+      "key": "ki2",
+      "title": "Fehlermeldungen beim Login fehlen, sind unverständlich oder verraten zu viel",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Username und Password sind nicht als Pflichtfelder gekennzeichnet. Test: Leere Felder, falsches Passwort, unbekannten Namen und locked_out_user prüfen und die Meldungen vergleichen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-08"
+    },
+    {
+      "key": "ki5",
+      "title": "Ungewöhnliche Eingaben in den Login-Feldern werden falsch verarbeitet",
+      "likelihood": 2,
+      "impact": 2,
+      "why": "Für Username und Password sind keine Grenzen angegeben. Test: Leerzeichen am Rand, abweichende Groß- und Kleinschreibung, Sonderzeichen und sehr lange Texte eingeben und die Reaktion prüfen.",
+      "source": "KI",
+      "included": true,
+      "id": "R-09"
+    },
+    {
+      "key": "erreichbar",
+      "title": "Wichtige Seiten sind nicht erreichbar oder leer",
+      "likelihood": 1,
+      "impact": 3,
+      "why": "Erkundete Seiten: 1.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-10"
+    },
+    {
+      "key": "skriptfehler",
+      "title": "Skriptfehler machen Funktionen unbrauchbar",
+      "likelihood": 1,
+      "impact": 2,
+      "why": "Bei der Erkundung nicht aufgetreten.",
+      "source": "Regeln",
+      "included": true,
+      "id": "R-11"
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC-001",
+      "path": "/",
+      "title": "Anmeldung ohne Eingaben wird abgewiesen",
+      "condition": "Benutzername leer, Passwort leer",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "7f8f056403a5663c",
+        "at": "2026-12-27T16:19:16.706Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-002",
+      "path": "/",
+      "title": "Anmeldung ohne Benutzername wird abgewiesen",
+      "condition": "Benutzername leer, Passwort ausgefüllt",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "Falsch-123!"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "c161f866860aef02",
+        "at": "2026-12-27T16:19:22.878Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-003",
+      "path": "/",
+      "title": "Anmeldung ohne Passwort wird abgewiesen",
+      "condition": "Benutzername ausgefüllt, Passwort leer",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "qa-cockpit@example.com"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "feeb3770f79d6320",
+        "at": "2026-12-27T16:19:24.710Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-004",
+      "path": "/",
+      "title": "Anmeldung mit unbekanntem Konto wird abgewiesen",
+      "condition": "Benutzername unbekannt, Passwort falsch",
+      "technique": "Entscheidungstabellentest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "qa-cockpit-unbekannt@example.com"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "Falsch-123!"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "rejected",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "1f8dde93ce8b0dbc",
+        "at": "2026-12-27T16:19:25.492Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-005",
+      "path": "/",
+      "title": "Passwort ist bei der Eingabe verdeckt",
+      "condition": "Passwortfeld zeigt keine Klartexteingabe",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "Sichtbar?"
+        }
+      ],
+      "expected": [
+        {
+          "type": "masked",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-01",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "8be5c82b6b5a9e0a",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-006",
+      "riskId": "R-01",
+      "path": "/",
+      "title": "Anmeldung mit gültigem Benutzer und gültigem Passwort gelingt",
+      "condition": "Gültige Klasse: standard_user mit dem auf der Seite genannten Passwort",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "standard_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "b3d1c94345ee3151",
+        "at": "2026-12-27T16:19:25.927Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-007",
+      "path": "/",
+      "title": "Seite / hat keine schweren Barrieren",
+      "condition": "WCAG 2.1 A und AA, automatisch prüfbarer Teil",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "a11y"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-02",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "5bca1829b5325dd7",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-008",
+      "riskId": "R-02",
+      "path": "/",
+      "title": "Anmeldung lässt sich mit der Eingabetaste absenden",
+      "condition": "Bedienung ohne Maus: Absenden mit der Eingabetaste im Passwortfeld",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "standard_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "enter",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Password“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "5c12029f0570ac91",
+        "at": "2026-12-27T16:19:26.293Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-009",
+      "riskId": "R-04",
+      "path": "/",
+      "title": "Anmeldung mit performance_glitch_user gelingt",
+      "condition": "Benutzer mit möglicher Verzögerung kommt hinein. Eine zulässige Dauer ist nicht vorgegeben und muss fachlich festgelegt werden.",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "performance_glitch_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "e780bf5441fc8357",
+        "at": "2026-12-27T16:19:26.644Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-010",
+      "riskId": "R-05",
+      "path": "/",
+      "title": "Anmeldung mit problem_user gelingt",
+      "condition": "Akzeptierter Benutzer problem_user verhält sich beim Login wie standard_user",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "problem_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "8f963d4d5f01427d",
+        "at": "2026-12-27T16:19:27.109Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-011",
+      "riskId": "R-05",
+      "path": "/",
+      "title": "Anmeldung mit error_user gelingt",
+      "condition": "Akzeptierter Benutzer error_user verhält sich beim Login wie standard_user",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "error_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "166cb71ec0e546b6",
+        "at": "2026-12-27T16:19:27.610Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-012",
+      "riskId": "R-05",
+      "path": "/",
+      "title": "Anmeldung mit visual_user gelingt",
+      "condition": "Akzeptierter Benutzer visual_user verhält sich beim Login wie standard_user",
+      "technique": "Äquivalenzklassenbildung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "visual_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "f43871715d234706",
+        "at": "2026-12-27T16:19:31.938Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-013",
+      "path": "/",
+      "title": "Seite / passt auf ein Smartphone",
+      "condition": "Breite 375 Pixel ohne seitliches Scrollen",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "viewport",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "type": "open",
+          "path": "/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noSideScroll"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-07",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "2747d3e4e60da7e4",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-014",
+      "path": "/",
+      "title": "Seite / wird fehlerfrei geladen",
+      "condition": "Antwort ohne Fehlercode, Seitentitel und Inhalt vorhanden",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "hasContent"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-10",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "89084cf8b502cded",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-015",
+      "path": "/",
+      "title": "Unbekannte Adresse liefert eine Fehlerseite",
+      "condition": "Nicht vorhandene Seite antwortet mit 404",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/qa-cockpit-gibt-es-nicht"
+        }
+      ],
+      "expected": [
+        {
+          "type": "status",
+          "code": 404
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-10",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "98cc79bdd4e38ca1",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-016",
+      "path": "/",
+      "title": "Seite / löst keinen Skriptfehler aus",
+      "condition": "Laden ohne unbehandelten JavaScript-Fehler",
+      "technique": "Intuitive Testfallermittlung",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "noJsErrors"
+        }
+      ],
+      "source": "Regeln",
+      "riskId": "R-11",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "plan",
+        "fingerprint": "e3589f3d9ad4bfd3",
+        "at": "2026-12-27T16:19:05.178Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-017",
+      "riskId": "R-01",
+      "path": "/",
+      "title": "Anmeldung gelingt nach einem Fehlversuch mit richtigem Passwort",
+      "condition": "Übergang von abgewiesen zu angemeldet ohne Neuladen der Seite",
+      "technique": "Zustandsübergangstest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "standard_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "falsches_passwort"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "029d037743e6c044",
+        "at": "2026-12-27T16:20:52.867Z"
+      },
+      "last": {
+        "runId": "L-001",
+        "status": "bestanden",
+        "at": "2026-12-27T16:21:13.995Z"
+      }
+    },
+    {
+      "id": "TC-018",
+      "riskId": "R-01",
+      "path": "/",
+      "title": "Abnahmetest: Nach Abweisung des gesperrten Benutzers gelingt die Anmeldung mit gültigem Benutzer",
+      "condition": "Teststufe Abnahmetest: Wechsel vom abgewiesenen Versuch mit locked_out_user zur Anmeldung mit standard_user auf derselben Seite",
+      "technique": "Zustandsübergangstest",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "locked_out_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          },
+          "value": "standard_user"
+        },
+        {
+          "type": "fill",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          },
+          "value": "secret_sauce"
+        },
+        {
+          "type": "click",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "expected": [
+        {
+          "type": "statusOk"
+        },
+        {
+          "type": "gone",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        }
+      ],
+      "source": "KI",
+      "control": "riskant",
+      "controlReason": "Drückt „Login“ und sendet damit Eingaben an die Website.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "702c6691af4b8206",
+        "at": "2026-12-27T17:13:04.536Z"
+      },
+      "last": null
+    },
+    {
+      "id": "TC-019",
+      "riskId": "R-10",
+      "path": "/",
+      "title": "Abnahmetest: Anmeldeseite zeigt alle nötigen Bedienelemente und Hinweise",
+      "condition": "Teststufe Abnahmetest: Benutzerfeld, Passwortfeld, Schaltfläche und Hinweis auf die Benutzernamen sind vorhanden",
+      "technique": "Checklistenbasiertes Testen",
+      "steps": [
+        {
+          "type": "open",
+          "path": "/"
+        }
+      ],
+      "expected": [
+        {
+          "type": "visible",
+          "target": {
+            "css": "[data-test=\"username\"]",
+            "desc": "Username"
+          }
+        },
+        {
+          "type": "visible",
+          "target": {
+            "css": "[data-test=\"password\"]",
+            "desc": "Password"
+          }
+        },
+        {
+          "type": "visible",
+          "target": {
+            "css": "[data-test=\"login-button\"]",
+            "desc": "Login"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Accepted usernames are:"
+        }
+      ],
+      "source": "KI",
+      "control": "harmlos",
+      "controlReason": "Liest nur. Alles, was Daten senden würde, wird im Netzwerk blockiert.",
+      "status": "freigegeben",
+      "approval": {
+        "mode": "einzeln",
+        "fingerprint": "4c4455453cc81e48",
+        "at": "2026-12-27T17:12:56.284Z"
+      },
+      "last": null
+    }
+  ],
+  "runs": [
+    {
+      "id": "L-001",
+      "kind": "Alle freigegebenen",
+      "startedAt": "2026-12-27T16:21:13.995Z",
+      "status": "fertig",
+      "headed": false,
+      "caseIds": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006",
+        "TC-007",
+        "TC-008",
+        "TC-009",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-014",
+        "TC-015",
+        "TC-016",
+        "TC-017"
+      ],
+      "results": {
+        "TC-001": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2514,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-001-0-2.jpg"
+        },
+        "TC-002": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2179,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-002-0-3.jpg"
+        },
+        "TC-003": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2081,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-003-0-3.jpg"
+        },
+        "TC-004": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2171,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-004-0-4.jpg"
+        },
+        "TC-005": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1512,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-005-0-2.jpg"
+        },
+        "TC-006": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2225,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-006-0-5.jpg"
+        },
+        "TC-007": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2095,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-007-0-1.jpg"
+        },
+        "TC-008": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2371,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-008-0-5.jpg"
+        },
+        "TC-009": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 6909,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-009-0-5.jpg"
+        },
+        "TC-010": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2277,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-010-0-5.jpg"
+        },
+        "TC-011": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2157,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-011-0-5.jpg"
+        },
+        "TC-012": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2145,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-012-0-5.jpg"
+        },
+        "TC-013": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1513,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-013-0-2.jpg"
+        },
+        "TC-014": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1415,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-014-0-2.jpg"
+        },
+        "TC-015": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1309,
+          "url": "https://www.saucedemo.com/qa-cockpit-gibt-es-nicht",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-015-0-1.jpg"
+        },
+        "TC-016": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 1412,
+          "url": "https://www.saucedemo.com/",
+          "blocked": [
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN"
+            },
+            {
+              "why": "write",
+              "method": "POST",
+              "url": "https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN"
+            }
+          ],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-016-0-1.jpg"
+        },
+        "TC-017": {
+          "status": "bestanden",
+          "attempts": 1,
+          "durationMs": 2564,
+          "url": "https://www.saucedemo.com/inventory.html",
+          "blocked": [],
+          "error": null,
+          "failedIndex": -1,
+          "repair": null,
+          "locatorMissing": false,
+          "image": "TC-017-0-7.jpg"
+        }
+      },
+      "images": {
+        "TC-001": [
+          "TC-001-0-0.jpg",
+          "TC-001-0-1.jpg",
+          "TC-001-0-2.jpg"
+        ],
+        "TC-002": [
+          "TC-002-0-0.jpg",
+          "TC-002-0-1.jpg",
+          "TC-002-0-2.jpg",
+          "TC-002-0-3.jpg"
+        ],
+        "TC-003": [
+          "TC-003-0-0.jpg",
+          "TC-003-0-1.jpg",
+          "TC-003-0-2.jpg",
+          "TC-003-0-3.jpg"
+        ],
+        "TC-004": [
+          "TC-004-0-0.jpg",
+          "TC-004-0-1.jpg",
+          "TC-004-0-2.jpg",
+          "TC-004-0-3.jpg",
+          "TC-004-0-4.jpg"
+        ],
+        "TC-005": [
+          "TC-005-0-0.jpg",
+          "TC-005-0-1.jpg",
+          "TC-005-0-2.jpg"
+        ],
+        "TC-006": [
+          "TC-006-0-0.jpg",
+          "TC-006-0-1.jpg",
+          "TC-006-0-2.jpg",
+          "TC-006-0-3.jpg",
+          "TC-006-0-4.jpg",
+          "TC-006-0-5.jpg"
+        ],
+        "TC-007": [
+          "TC-007-0-0.jpg",
+          "TC-007-0-1.jpg"
+        ],
+        "TC-008": [
+          "TC-008-0-0.jpg",
+          "TC-008-0-1.jpg",
+          "TC-008-0-2.jpg",
+          "TC-008-0-3.jpg",
+          "TC-008-0-4.jpg",
+          "TC-008-0-5.jpg"
+        ],
+        "TC-009": [
+          "TC-009-0-0.jpg",
+          "TC-009-0-1.jpg",
+          "TC-009-0-2.jpg",
+          "TC-009-0-3.jpg",
+          "TC-009-0-4.jpg",
+          "TC-009-0-5.jpg"
+        ],
+        "TC-010": [
+          "TC-010-0-0.jpg",
+          "TC-010-0-1.jpg",
+          "TC-010-0-2.jpg",
+          "TC-010-0-3.jpg",
+          "TC-010-0-4.jpg",
+          "TC-010-0-5.jpg"
+        ],
+        "TC-011": [
+          "TC-011-0-0.jpg",
+          "TC-011-0-1.jpg",
+          "TC-011-0-2.jpg",
+          "TC-011-0-3.jpg",
+          "TC-011-0-4.jpg",
+          "TC-011-0-5.jpg"
+        ],
+        "TC-012": [
+          "TC-012-0-0.jpg",
+          "TC-012-0-1.jpg",
+          "TC-012-0-2.jpg",
+          "TC-012-0-3.jpg",
+          "TC-012-0-4.jpg",
+          "TC-012-0-5.jpg"
+        ],
+        "TC-013": [
+          "TC-013-0-0.jpg",
+          "TC-013-0-1.jpg",
+          "TC-013-0-2.jpg"
+        ],
+        "TC-014": [
+          "TC-014-0-0.jpg",
+          "TC-014-0-1.jpg",
+          "TC-014-0-2.jpg"
+        ],
+        "TC-015": [
+          "TC-015-0-0.jpg",
+          "TC-015-0-1.jpg"
+        ],
+        "TC-016": [
+          "TC-016-0-0.jpg",
+          "TC-016-0-1.jpg"
+        ],
+        "TC-017": [
+          "TC-017-0-0.jpg",
+          "TC-017-0-1.jpg",
+          "TC-017-0-2.jpg",
+          "TC-017-0-3.jpg",
+          "TC-017-0-4.jpg",
+          "TC-017-0-5.jpg",
+          "TC-017-0-6.jpg",
+          "TC-017-0-7.jpg"
+        ]
+      },
+      "allure": true,
+      "finishedAt": "2026-12-27T16:21:56.026Z"
+    }
+  ],
+  "findings": [],
+  "ai": {
+    "calls": 9,
+    "input": 29963,
+    "output": 17571,
+    "notes": [],
+    "by": {
+      "management": {
+        "calls": 1,
+        "input": 1145,
+        "output": 712
+      },
+      "design": {
+        "calls": 8,
+        "input": 28818,
+        "output": 16859
+      }
+    }
+  },
+  "trials": {},
+  "tasks": [
+    {
+      "id": "A-001",
+      "text": "Erstelle testfälle für Netzwerktests mit HHTP und implementiere diese Test",
+      "at": "2026-12-27T16:20:18.509Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [
+        {
+          "title": "Anmeldung mit gültigem Benutzer und falschem Passwort wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Anmeldung mit gesperrtem Benutzer wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Passwort in Großbuchstaben wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Vertauschte Eingaben in Benutzername und Passwort werden abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Umlaute und Sonderzeichen im Login werden sauber abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        }
+      ],
+      "recommendation": "Beginnen Sie mit dem falschen Passwort, dem gesperrten Benutzer und der erneuten Anmeldung nach einem Fehlversuch. Diese drei Fälle zeigen, ob die Anmeldung die richtigen Personen hineinlässt und die falschen abweist. Reine Netzwerktests sind damit nur zum kleinen Teil abgedeckt: Geprüft wird, ob die Startseite erfolgreich antwortet, und danach das Verhalten der Anmeldung im Browser. Die Testfälle sind Vorschläge und wurden noch nicht als Testcode umgesetzt oder ausgeführt.",
+      "openPoints": [
+        "HTTP-Methoden, Header, Weiterleitungen, Cookies und Antwortinhalte lassen sich mit den verfügbaren Schritten und Prüfungen nicht testen. Bitte angeben, welche Anfragen mit welchen Statuscodes erwartet werden.",
+        "Es ist nicht bekannt, ob die Anmeldung überhaupt eine HTTP-Anfrage an einen Server sendet oder nur im Browser geprüft wird. Davon hängt ab, ob ein HTTP-Test der Anmeldung möglich ist.",
+        "Für die Umsetzung als Testcode fehlt die Angabe des gewünschten Werkzeugs und der Programmiersprache.",
+        "Netzwerkfehler wie Verbindungsabbruch, Zeitüberschreitung oder Serverfehler lassen sich mit den verfügbaren Schritten nicht nachstellen.",
+        "Der Direktaufruf geschützter Seiten ohne Anmeldung ist nicht testbar, weil nur die Startseite erkundet wurde.",
+        "Für die Dauer der Anmeldung und die Antwortzeit fehlt ein Zielwert.",
+        "Die Website führt locked_out_user unter den akzeptierten Benutzernamen auf. Der Name deutet auf eine Sperre hin; bitte bestätigen, dass die Abweisung gewollt ist.",
+        "Es fehlen Vorgaben zu Groß- und Kleinschreibung, zur maximalen Eingabelänge und zu den Texten der Fehlermeldungen. Grenzwerte und Meldungstexte werden deshalb nicht geprüft."
+      ],
+      "proposals": [
+        {
+          "id": "V-01",
+          "case": {
+            "riskId": "R-01",
+            "path": "/",
+            "title": "Anmeldung gelingt nach einem Fehlversuch mit richtigem Passwort",
+            "condition": "Übergang von abgewiesen zu angemeldet ohne Neuladen der Seite",
+            "technique": "Zustandsübergangstest",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"username\"]",
+                  "desc": "Username"
+                },
+                "value": "standard_user"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"password\"]",
+                  "desc": "Password"
+                },
+                "value": "falsches_passwort"
+              },
+              {
+                "type": "click",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"password\"]",
+                  "desc": "Password"
+                },
+                "value": "secret_sauce"
+              },
+              {
+                "type": "click",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "statusOk"
+              },
+              {
+                "type": "gone",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Vertippen ist alltäglich und darf berechtigte Personen nicht aussperren.",
+          "status": "uebernommen",
+          "caseId": "TC-017"
+        }
+      ]
+    },
+    {
+      "id": "A-002",
+      "text": "Füge diesen Testfall hinzu. Login mit user master-of-universe PW: hallo",
+      "at": "2026-12-27T17:11:31.849Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [
+        {
+          "title": "Anmeldung mit master-of-universe und Passwort hallo wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        }
+      ],
+      "recommendation": "Beginne mit der gewünschten Anmeldung als master-of-universe mit dem Passwort hallo. Der Name steht nicht in der Liste der zugelassenen Benutzer und das Passwort weicht vom angegebenen ab, deshalb sollte die Website den Zugang verweigern. Prüfe vorab, ob dir der vorhandene Testfall mit einem unbekannten Konto bereits genügt, denn er deckt denselben Fall mit anderen Daten ab.",
+      "openPoints": [
+        "Der Auftrag nennt kein erwartetes Ergebnis. Angenommen ist eine Abweisung, weil master-of-universe nicht unter den zugelassenen Benutzernamen steht. Falls das Konto gültig sein soll, muss das erwartete Ergebnis geändert werden.",
+        "Der Testfall überschneidet sich fachlich mit dem vorhandenen Testfall \"Anmeldung mit unbekanntem Konto wird abgewiesen\". Neu sind nur die konkreten Zugangsdaten.",
+        "Benutzername und Passwort sind beide ungültig. Bei einer Abweisung bleibt daher offen, welche der beiden Angaben der Grund war.",
+        "Der Wortlaut der Fehlermeldung ist nicht bekannt und wird deshalb nicht geprüft."
+      ],
+      "proposals": []
+    },
+    {
+      "id": "A-003",
+      "text": "Identifiziere alle Testfälle nach den Teststufen von ISTQB",
+      "at": "2026-12-27T17:12:39.433Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [
+        {
+          "title": "Systemtest: Anmeldung mit gesperrtem Benutzer wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Bekannter Benutzer mit falschem Passwort wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Passwort in falscher Großschreibung wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Passwort mit führendem Leerzeichen wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Unbekannter Benutzername mit Umlauten wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Sehr langer Benutzername wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Systemtest: Benutzername nur aus Leerzeichen wird abgewiesen",
+          "reason": "Element  gibt es auf der Seite nicht"
+        }
+      ],
+      "recommendation": "Beginne mit dem gesperrten Benutzer, dem falschen Passwort bei bekanntem Benutzer und der falschen Großschreibung im Passwort. Diese drei Fälle zeigen, ob die Anmeldung wirklich nur berechtigte Personen hineinlässt. Danach folgt der Wechsel vom gesperrten zum gültigen Benutzer, weil er einen typischen Ablauf aus Nutzersicht prüft. Über die Website lassen sich nur das Gesamtsystem und die Sicht der Nutzer prüfen, für die übrigen Stufen fehlen Zugänge und Angaben.",
+      "openPoints": [
+        "Komponententest: Quellcode und einzelne Bausteine der Anmeldung liegen nicht vor, daher sind keine Testfälle ableitbar.",
+        "Komponentenintegrationstest: Schnittstellen zwischen Oberfläche, Anmeldelogik und Benutzerdaten sind nicht beschrieben.",
+        "Systemintegrationstest: Es ist nicht bekannt, ob die Anmeldung externe Systeme oder Dienste nutzt.",
+        "Abnahmetest: Die Anforderung lautet nur \"Login Funktion\". Abnahmekriterien fehlen, die Abnahmefälle sind deshalb Vorschläge.",
+        "Die 17 vorhandenen Testfälle prüfen nach ihren Titeln das Gesamtsystem über die Oberfläche und sind am ehesten dem Systemtest zuzuordnen. Bitte bestätigen.",
+        "locked_out_user steht auf der Seite unter den akzeptierten Benutzernamen, der Name deutet aber auf eine Sperre hin. Bitte bestätigen, dass die Anmeldung abgewiesen werden soll.",
+        "Es ist nicht festgelegt, ob Groß- und Kleinschreibung oder Leerzeichen am Rand beim Benutzernamen toleriert werden.",
+        "Für beide Felder sind keine Längengrenzen angegeben, daher ist keine Grenzwertanalyse möglich."
+      ],
+      "proposals": [
+        {
+          "id": "V-01",
+          "case": {
+            "riskId": "R-01",
+            "path": "/",
+            "title": "Abnahmetest: Nach Abweisung des gesperrten Benutzers gelingt die Anmeldung mit gültigem Benutzer",
+            "condition": "Teststufe Abnahmetest: Wechsel vom abgewiesenen Versuch mit locked_out_user zur Anmeldung mit standard_user auf derselben Seite",
+            "technique": "Zustandsübergangstest",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"username\"]",
+                  "desc": "Username"
+                },
+                "value": "locked_out_user"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"password\"]",
+                  "desc": "Password"
+                },
+                "value": "secret_sauce"
+              },
+              {
+                "type": "click",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"username\"]",
+                  "desc": "Username"
+                },
+                "value": "standard_user"
+              },
+              {
+                "type": "fill",
+                "target": {
+                  "css": "[data-test=\"password\"]",
+                  "desc": "Password"
+                },
+                "value": "secret_sauce"
+              },
+              {
+                "type": "click",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              }
+            ],
+            "expected": [
+              {
+                "type": "statusOk"
+              },
+              {
+                "type": "gone",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": true,
+          "reason": "Die Sperre eines Kontos darf andere berechtigte Personen am selben Gerät nicht aussperren.",
+          "status": "uebernommen",
+          "caseId": "TC-018"
+        },
+        {
+          "id": "V-02",
+          "case": {
+            "riskId": "R-10",
+            "path": "/",
+            "title": "Abnahmetest: Anmeldeseite zeigt alle nötigen Bedienelemente und Hinweise",
+            "condition": "Teststufe Abnahmetest: Benutzerfeld, Passwortfeld, Schaltfläche und Hinweis auf die Benutzernamen sind vorhanden",
+            "technique": "Checklistenbasiertes Testen",
+            "steps": [
+              {
+                "type": "open",
+                "path": "/"
+              }
+            ],
+            "expected": [
+              {
+                "type": "visible",
+                "target": {
+                  "css": "[data-test=\"username\"]",
+                  "desc": "Username"
+                }
+              },
+              {
+                "type": "visible",
+                "target": {
+                  "css": "[data-test=\"password\"]",
+                  "desc": "Password"
+                }
+              },
+              {
+                "type": "visible",
+                "target": {
+                  "css": "[data-test=\"login-button\"]",
+                  "desc": "Login"
+                }
+              },
+              {
+                "type": "text",
+                "value": "Accepted usernames are:"
+              }
+            ],
+            "source": "KI"
+          },
+          "recommended": false,
+          "reason": "Der Fall sichert die Grundlage der Anmeldung ab, die erfolgreiche Anmeldungen bereits weitgehend mitprüfen.",
+          "status": "uebernommen",
+          "caseId": "TC-019"
+        }
+      ]
+    },
+    {
+      "id": "A-004",
+      "text": "HTTP Methoden sollen getestet werden",
+      "at": "2026-12-27T17:14:06.367Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [],
+      "recommendation": "Ich schlage keine neuen Testfälle vor, weil sich der Auftrag mit den verfügbaren Schritten (Felder ausfüllen, klicken, Eingabetaste) nicht erfüllen lässt. Den normalen Seitenaufruf prüft bereits der vorhandene Testfall „Seite / wird fehlerfrei geladen“. Klären Sie zuerst, welche Adressen auf welche Arten von Anfragen wie antworten sollen. Danach lassen sich die Prüfungen mit einem Werkzeug umsetzen, das Anfragen direkt an den Server schickt.",
+      "openPoints": [
+        "Methoden wie POST, PUT, PATCH, DELETE, HEAD und OPTIONS lassen sich mit den verfügbaren Schritten nicht gezielt senden. Dafür ist ein Werkzeug für direkte HTTP-Anfragen nötig.",
+        "GET auf / ist nur über das Öffnen der Seite prüfbar und durch „Seite / wird fehlerfrei geladen“ bereits abgedeckt. Ein weiterer Testfall wäre eine Wiederholung.",
+        "Die Anforderung „Login Funktion“ nennt weder erlaubte noch verbotene Methoden. Es fehlt eine Liste je Adresse mit dem erwarteten Statuscode, zum Beispiel für nicht erlaubte Methoden.",
+        "Aus den Daten geht nicht hervor, ob die Anmeldung überhaupt eine Anfrage an den Server sendet oder nur im Browser geprüft wird. Falls es eine Anfrage gibt, fehlen Adresse, Methode und Datenformat.",
+        "Ob Benutzername oder Passwort beim Anmelden in der Adresse landen, ist nicht prüfbar: Es gibt nur die Prüfung, ob die Adresse einen Text enthält, nicht, ob er fehlt.",
+        "Erkundet ist nur die Seite /. Für andere Adressen, etwa Seiten nach der Anmeldung, fehlen die Angaben.",
+        "Bitte klären, ob der Betreiber der Website direkte Anfragen mit ändernden Methoden wie PUT oder DELETE erlaubt."
+      ],
+      "proposals": []
+    },
+    {
+      "id": "A-005",
+      "text": "R-03 Geschützte Seiten sind ohne Anmeldung per Direktaufruf erreichbar",
+      "at": "2026-12-27T17:15:31.565Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [],
+      "recommendation": "Ich schlage vorerst keinen Testfall vor, weil sich der Auftrag mit den vorliegenden Daten nicht erfüllen lässt. Erkundet ist nur die Anmeldeseite, und die ist absichtlich ohne Anmeldung erreichbar. Lassen Sie zuerst die Seiten hinter der Anmeldung mit einem gültigen Benutzer erkunden, zum Beispiel mit standard_user. Danach lässt sich für jede dieser Seiten prüfen, ob sie ohne Anmeldung verschlossen bleibt.",
+      "openPoints": [
+        "Es ist keine geschützte Seite bekannt: Erkundet ist nur \"/\". Die Pfade der Seiten hinter der Anmeldung fehlen, daher ist der Direktaufruf nicht testbar.",
+        "Das erwartete Verhalten fehlt: Die Anforderung \"Login Funktion\" sagt nicht, ob ein Direktaufruf ohne Anmeldung zur Anmeldeseite umleiten, eine Meldung zeigen oder einen Fehlerstatus liefern soll.",
+        "Es ist nicht festgelegt, welche Seiten eine Anmeldung erfordern und welche öffentlich sein dürfen.",
+        "Offen ist, ob es eine Abmeldung gibt. Erst wenn sie erkundet ist, lässt sich prüfen, ob geschützte Seiten nach dem Abmelden wieder gesperrt sind.",
+        "Offen ist, ob eine Sitzung abläuft und nach welcher Zeit. Ohne diese Angabe ist der Zugriff nach Ablauf nicht prüfbar.",
+        "Für die späteren Testfälle muss jeder Test ohne bestehende Anmeldung starten, also mit leerer Browsersitzung. Bitte bestätigen, dass die Testumgebung das sicherstellt.",
+        "Testfälle allein auf der Anmeldeseite würden R-03 nicht abdecken und vorhandene Testfälle zur abgewiesenen Anmeldung wiederholen. Sie wurden deshalb weggelassen."
+      ],
+      "proposals": []
+    },
+    {
+      "id": "A-006",
+      "text": "Geschützte Seiten sind ohne Anmeldung per Direktaufruf erreichbar\n\neine geschütze seite ist https://www.saucedemo.com/inventory.html",
+      "at": "2026-12-27T17:16:42.629Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [],
+      "recommendation": "Ich schlage noch keinen Testfall vor, weil sich der Auftrag mit den bisher erkundeten Daten nicht zuverlässig umsetzen lässt. Erkundet ist nur die Anmeldeseite, ein Test muss aber direkt mit /inventory.html beginnen. Lassen Sie zuerst /inventory.html ohne Anmeldung erkunden und legen Sie fest, was dort passieren soll. Bis dahin können Sie die Adresse von Hand in einem neuen privaten Browserfenster öffnen und prüfen, ob Inhalte ohne Anmeldung sichtbar sind.",
+      "openPoints": [
+        "/inventory.html ist nicht erkundet. Testfälle dürfen nur auf erkundeten Seiten starten, und der Direktaufruf einer anderen Adresse ist als Testschritt nicht verfügbar.",
+        "Das erwartete Verhalten beim Direktaufruf ohne Anmeldung fehlt: Weiterleitung zur Anmeldeseite, Fehlermeldung oder Fehlerstatus? Die Anforderung \"Login Funktion\" legt das nicht fest.",
+        "Es ist nicht bekannt, an welchen Elementen oder Inhalten von /inventory.html ein unberechtigter Zugriff erkennbar wäre. Dafür müsste die Seite auch im angemeldeten Zustand erkundet werden.",
+        "Es ist nur eine geschützte Seite genannt. Gibt es weitere, werden deren Adressen benötigt.",
+        "Zu klären ist, ob jeder Testfall mit einer frischen Browsersitzung ohne gespeicherte Anmeldung startet. Sonst wäre das Ergebnis nicht aussagekräftig.",
+        "Der Zugriff nach dem Abmelden oder nach Ablauf der Sitzung lässt sich nicht testen, weil in den Daten keine Abmeldefunktion und keine Sitzungsdauer beschrieben sind.",
+        "Ein Fehlversuch auf der Anmeldeseite ersetzt den Direktaufruf nicht und ist durch vorhandene Testfälle bereits abgedeckt."
+      ],
+      "proposals": []
+    },
+    {
+      "id": "A-007",
+      "text": "Erstelle Testfälle, dass geschütze seiten ohne erfolgreicher anmeldung nicht abrufbar sind mit https://www.saucedemo.com/inventory.html",
+      "at": "2026-12-27T17:17:42.532Z",
+      "source": "KI",
+      "note": null,
+      "rejected": [
+        {
+          "title": "Bekannter Benutzer mit falschem Passwort erhält keinen Zugang",
+          "reason": "Element  gibt es auf der Seite nicht"
+        },
+        {
+          "title": "Passwort in Großbuchstaben verschafft keinen Zugang",
+          "reason": "Element  gibt es auf der Seite nicht"
+        }
+      ],
+      "recommendation": "Der eigentliche Auftrag, der direkte Aufruf von /inventory.html ohne Anmeldung, lässt sich noch nicht testen, weil bisher nur die Anmeldeseite erkundet wurde. Lass deshalb zuerst /inventory.html ohne Anmeldung erkunden und lege fest, was dabei passieren soll. Bis dahin kannst du mit dem Testfall zum falschen Passwort beginnen. Er zeigt, dass eine gescheiterte Anmeldung nicht weiterführt, ersetzt den Direktaufruf aber nicht.",
+      "openPoints": [
+        "Der Direktaufruf von https://www.saucedemo.com/inventory.html ohne Anmeldung ist nicht abgedeckt: Die Seite wurde nicht erkundet und kann daher nicht als Startseite eines Testfalls dienen. R-03 bleibt damit offen.",
+        "Das erwartete Verhalten beim Direktaufruf fehlt in den Anforderungen, zum Beispiel Weiterleitung zur Anmeldeseite, Fehlermeldung oder Fehlerseite.",
+        "Es fehlt eine Liste aller Seiten, die nur nach Anmeldung erreichbar sein sollen. Genannt ist nur /inventory.html.",
+        "Ob geschützte Seiten nach einer Abmeldung oder über die Zurück-Taste des Browsers gesperrt sind, ist nicht testbar: Der Bereich nach der Anmeldung und eine Abmeldefunktion wurden nicht erkundet.",
+        "Ob /inventory.html nach einem Fehlversuch weiterhin gesperrt ist, lässt sich nicht prüfen, weil die verfügbaren Schritte keinen Aufruf einer zweiten Adresse erlauben.",
+        "Die Abweisung bei leeren Feldern, unbekanntem Konto und gesperrtem Benutzer ist bereits durch vorhandene Testfälle abgedeckt und wird hier nicht wiederholt."
+      ],
+      "proposals": []
+    }
+  ]
+}
