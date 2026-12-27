@@ -1,4 +1,4 @@
-# QA-Cockpit
+# Autonomous smoketest cockpit
 
 **Drei Agenten testen eine Website. Der Mensch behält die Kontrolle.**
 
