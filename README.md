@@ -167,5 +167,5 @@ Details zu Netzwerkschutz und Protokoll stehen in der [Anleitung](docs/anleitung
 
 | Dokument | Inhalt |
 |---|---|
-| [Anleitung](docs/anleitung.md) | Erster Test, eigene Websites, Bedienung, KI, Skills, Datenschutz, Problemlösung |
+| [Anleitung](docs/manual.md) | Erster Test, eigene Websites, Bedienung, KI, Skills, Datenschutz, Problemlösung |
 | [Für Entwickler](docs/entwicklung.md) | Projektaufbau, eigene Agenten, Tests ohne Cockpit, Open-Source-Bausteine |
